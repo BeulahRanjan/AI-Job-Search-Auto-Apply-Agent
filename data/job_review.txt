@@ -1,0 +1,1282 @@
+================================================================================
+JOB 1
+================================================================================
+Company: sarvam
+Title: Platform Engineer, AI Infrastructure
+Location: Bengaluru | Chennai
+Salary: None
+Employment type: FullTime
+Workplace type: OnSite
+Remote: False
+URL: https://jobs.ashbyhq.com/sarvam/fcb15601-6440-41f7-aa79-b9992057a4b2
+
+JOB DESCRIPTION:
+Platform Engineer - AI Infrastructure
+
+About Sarvam
+
+Sarvam is building the bedrock of Sovereign AI for India. The company is developing India’s full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India’s leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC.
+
+About the Role
+
+Sarvam runs a large, multi-vendor GPU fleet that serves two demanding workloads on the same physical infrastructure: training jobs that span hundreds of GPUs, and inference services that must hold a flat p99 under production load. This role builds the platform that sits on top of that fleet - the scheduling, scaling, multi-tenancy, serving, and self-service layers that let our ML teams use thousands of GPUs without a human in the loop for every job.
+
+This is the build side of infrastructure, not the operate side. Our SREs keep the fleet reliable and carry the pager; you build the systems that make the fleet usable - and that make it break less in the first place. The work is heavy software engineering: you will design and ship control-plane services, scheduler integrations, autoscaling controllers, the inference-serving platform, RBAC and quota systems, observability and cost tooling, and the CLI and APIs ML engineers touch every day. You will treat the platform as a product and its internal users as customers.
+
+You should be a strong systems engineer who is fluent in Kubernetes at the controller and internals level, comfortable in Go or Python, and literate in the GPU-specific constraints - MIG and GPU sharing, gang scheduling, topology-aware placement, RDMA - that make this different from a generic cloud platform.
+
+What You’ll Do
+
+This is the surface area of the platform. You won't own all of it at once - you'll take a capability and build it end to end - but you should be excited by most of it.
+
+ - The serving platform. The control plane that turns a model artifact into a scalable, multi-tenant endpoint: intelligent routing and load balancing across replicas, rollout machinery (canary, blue-green, rollback), traffic splitting, model-version integration etc.
+
+ - The scaling and elasticity layer. Autoscaling for both training (elastic and gang scaling, scale-to-fit) and serving (queue-depth and utilization-driven), capacity pooling across clusters, burst handling, preemption and reclaim, and efficient bin-packing across GPUs etc.
+
+ - Scheduling and orchestration. The scheduler layer itself - Kueue, Volcano, Slurm-on-Kubernetes, or custom controllers - with gang scheduling, priority and preemption, queue fairness, quota enforcement, and topology-aware placement that keeps a job's ranks on the same fabric island.
+
+ - Multi-tenancy, RBAC, and isolation. The tenant model and namespacing, RBAC and policy, quota and fair-share enforcement, MIG / MPS / time-slicing exposed as self-service tiers, secrets and credential management, and audit logging.
+
+ - Networking components. Platform-level network plumbing - CNI configuration and custom components, ingress and service routing, RDMA / SR-IOV exposure into pods, tenant network policy and segmentation, and multi-cluster connectivity.
+
+ - Observability and cost tooling. The metrics, logging, and tracing pipeline as a platform feature with cardinality managed at fleet scale.
+
+ - The storage and data path. Abstractions over the parallel filesystem, caching tiers, volume provisioning, and data-locality-aware placement.
+
+ - Developer experience and self-service. The layer ML engineers actually touch - CLI, SDK, and APIs, job-submission abstractions and inner-loop tooling.
+
+ - Provisioning and infrastructure-as-code. The control plane that stands clusters up reproducibly - Terraform, Crossplane, or operators; node lifecycle and image management; driver and firmware rollout automation; and multi-vendor cluster bring-up.
+
+What We're Looking For
+
+ - 5+ years building infrastructure or platform software, with a track record of systems you designed and shipped - not scripts and glue, but services and control planes that others built on.
+
+ - Strong software engineering in Go or Python, with the judgment to build maintainable systems and the depth to debug them in production.
+
+ - Kubernetes at the controller and internals level - you have written operators or controllers, understand the scheduler and API machinery, and know where its abstractions leak.
+
+ - Working literacy in the GPU-specific platform constraints: MIG and GPU sharing, gang scheduling, topology- and fabric-aware placement, and why training and serving contend for the same hardware.
+
+ - A product mindset toward internal users - you design APIs and abstractions people want to use, and you measure the platform by adoption and self-service, not by tickets closed.
+
+ - The range to own a capability end to end, from design through rollout to the documentation that makes it self-serve.
+
+Bonus Points
+
+ - Having built a serving or inference or training platform - routing, autoscaling, and rollout for model endpoints at scale, fine-tuning as a service etc.
+
+ - Experience with GPU scheduling systems (Kueue, Volcano, Slurm, Run:ai, or custom schedulers) in multi-tenant production.
+
+ - Multi-tenant isolation (MIG, MPS, time-slicing) shipped as a self-service platform capability rather than a one-off configuration.
+
+ - Deep Kubernetes networking - CNI internals, custom network components, or RDMA / SR-IOV in pods.
+
+ - On-premise GPU platform work, including multi-vendor or Indian NCP environments.
+
+ - Open-source contributions to Kubernetes, scheduling, or GPU-platform projects.
+
+Why Sarvam?
+
+Sarvam is a fast-moving, high talent-density team building full-stack AI for India, working on problems that push the frontiers of AI with real population-scale impact.
+
+Work alongside researchers, engineers, builders, and business leaders who move fast and hold each other to a very high bar
+
+High ownership and high impact, from day one
+
+Everything we do is AI-first, from the way we build and ship to the way we think about problems
+
+You can work on problems that could change how an entire country learns, works, and communicates
+
+If you want to work on problems at the frontier of AI in India, Sarvam is the place to be.
+
+ 
+ 
+ 
+ 
+
+
+================================================================================
+JOB 2
+================================================================================
+Company: sarvam
+Title: Software Development Engineer 2, Model API Platform
+Location: Bengaluru
+Salary: None
+Employment type: FullTime
+Workplace type: OnSite
+Remote: False
+URL: https://jobs.ashbyhq.com/sarvam/0371342b-5cb8-487b-9310-4d0eb5b37f47
+
+JOB DESCRIPTION:
+About Sarvam
+
+Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV and Khosla Ventures. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC and LIC.
+
+
+About the role
+
+Sarvam's model APIs (ASR, TTS, Vision, LLM, Translate) are how developers and enterprises ship products on our foundation models. The platform handles tens of millions of API calls every day, over HTTP and WebSockets, with metering, billing, prepaid wallets and rate-limiting all part of the same stack.
+
+We are hiring a Software Engineer to own major parts of this platform end to end, working closely with the Staff Engineer who leads its architecture. You will take an area such as speech to text pipeline,or text to speech pipeline, and be accountable for its reliability, performance and end-to-end latencies. This role is for someone who is obsessed with latencies, optimizes services and network paths to shave off milliseconds, ships fast, reasons from first principles, and treats AI as the default way to get engineering work done.
+
+
+What you will do
+
+
+Own a platform area end to end
+
+• Own one or more major parts of the platform, such as the WebSocket streaming layer, a speech recognition pipeline, or text to speech pipeline: build, operate and improve them.
+
+• Turn loosely defined goals into RFCs, milestones and shipped results, and write down the decisions and trade-offs.
+
+• Be accountable after launch: on-call, incident response, root-cause analysis and follow-through on fixes.
+
+• Make the call when a decision is needed, and own the outcome.
+
+• Obsessed with latencies, dissecting existing services to understand the system, and tuning the right knobs to optimize performance.
+
+• Bring services across without regressions in customer-facing APIs, latency or reliability.
+
+
+Build real-time and model-serving pipelines
+
+• Build and operate streaming infrastructure: WebSocket connections, long-lived sessions queue-based batch processing, backpressure and low-latency model invocation.
+
+• Engineer audio pipelines: TTS chunking around model context limits, sample-rate conversion and format encoding, and VAD-based silence detection for ASR.
+
+• Hold your services to sub-100ms latency SLOs in a multi-tenant environment, and know where every millisecond goes.
+
+
+Think in systems and from first principles
+
+• Reasons from constraints: latency budgets per hop, throughput, cost per request, failure modes and tenant isolation.
+
+• Use back-of-the-envelope estimates to decide what to build, what to optimize and what to leave alone.
+
+• Prefer simple designs you can fully explain over clever ones you cannot.
+
+• Build in observability from day one: logging, metrics and tracing that let anyone debug production quickly.
+
+
+Raise the bar for the team
+
+• Strengthen the integration testing harness so the team can ship fast without breaking customer-facing APIs.
+
+• Partner with the Inference and MLOps teams on making model serving fast, reliable and operable.
+
+• Mentor junior engineers through RFC reviews, code review and pairing.
+
+• Practice design-first, documentation-first engineering: RFCs before code, no tribal knowledge.
+
+
+What we are looking for
+
+• 4–6 years of building and operating production backend systems.
+
+• At least one service you owned end to end under real load, including what broke and what you changed.
+
+• Strong distributed-systems fundamentals: concurrency, networking, queues, caching, consistency and failure modes.
+
+• Experience with low-latency or high-throughput services, and comfort reasoning about p95 and p99 latency.
+
+• Solid fundamentals with a relational database and a cache, such as PostgreSQL and Redis: schema design, query performance and caching strategy.
+
+• Fluency in at least one backend language and willingness to work in both Python and Golang.
+
+• Experience running services with containers, CI/CD and production monitoring.
+
+• Daily, hands-on use of AI tools in your engineering workflow, with concrete examples of what you automated or sped up.
+
+• A bias for action: fast on reversible decisions, careful on irreversible ones.
+
+• Clear writing, especially RFCs and design docs that others can act on.
+
+
+Good to have (not required)
+
+• Voice AI or real-time audio experience: WebSockets, WebRTC, streaming ASR or TTS, or audio processing with FFmpeg or pyav, codecs, sample rates and VAD.
+
+• Production experience in Go, or in Python with FastAPI.
+
+• Experience serving LLM, ASR, TTS or vision models in production.
+
+• Experience building metering, billing, wallet or payments infrastructure.
+
+• Running services on Kubernetes in production.
+
+• Time at an early- or growth-stage startup.
+
+
+Why Sarvam
+
+• A fast-moving, high talent-density team building full-stack AI for India, with real population-scale impact.
+
+• Researchers, engineers, builders and business leaders who move fast and hold each other to a very high bar.
+
+• High ownership and high impact from day one.
+
+• AI-first in everything, from how we build and ship to how we think about problems
+
+
+================================================================================
+JOB 3
+================================================================================
+Company: sarvam
+Title: Software Development Engineer 3, Infrastructure Security (DevSecOps)
+Location: Bengaluru
+Salary: None
+Employment type: FullTime
+Workplace type: OnSite
+Remote: False
+URL: https://jobs.ashbyhq.com/sarvam/1dd07b8b-0c0b-422a-8ff4-c99bdc5add68
+
+JOB DESCRIPTION:
+About the team
+
+Sarvam builds Indic-language AI used at population scale. The CPU Infrastructure team runs everything outside the GPU fleet: Kubernetes across Azure, AWS, GCP and Indian sovereign clouds, the network between them, Cloudflare, identity, secrets, observability, cost and the delivery pipeline every product ships through.
+
+The team builds and runs what it builds. Engineers own real systems end to end, and every repeated piece of manual work is a candidate for automation. As an AI company, we are building AI agents into our own operations, to plan and review infrastructure changes, triage alerts and handle routine issues, with engineers setting the guardrails.
+
+About the role
+
+You are an infrastructure engineer whose first instinct is security, and who builds rather than only operates. You have worked on banking, fintech, payments or similarly regulated products, where a misconfiguration is an incident and an audit is routine. Here you set what “secure” means across Sarvam’s infrastructure and build the automation that enforces it, so security is a property of the pipeline rather than a review step. You work closely with the compliance team.
+
+This is a hands-on role: most of your time goes into building, and you guide engineering teams across Sarvam on security — setting standards, reviewing security-relevant work and mentoring engineers.
+
+Responsibilities
+
+• Define and enforce security baselines for Kubernetes, cloud accounts, container images and CI/CD across all clouds
+
+• Write the policy gates in the delivery pipeline (OPA / Conftest, Kyverno or equivalent): network exposure, IAM, image provenance, secrets, data residency
+
+• Own secrets and workload identity: Vault or cloud-native equivalents, rotation, short-lived and scoped credentials, no long-lived keys
+
+• Build detection and response: runtime security (Falco / Tetragon or equivalent), log-based detections, alerting and playbooks
+
+• Run the finding-to-fix loop for security findings: triage, assign, fix, add a detection, retest
+
+• Use LLMs and AI agents in security work: triaging findings, reviewing infrastructure changes, tuning detections, drafting incident timelines — and secure the agents themselves with scoped, short-lived permissions and audit trails
+
+• Harden the supply chain: image signing and scanning, dependency policy, SBOMs
+
+• Automate compliance evidence (CERT-In, ISO 27001, SOC 2, DPDP) together with the compliance team
+
+• Set the security standards other engineers follow and review security-relevant changes
+
+• Take part in on-call and lead security incidents
+
+Requirements
+
+• 5–9 years in DevOps, platform or security engineering, with at least 2 in a bank, fintech, payments company or other regulated environment
+
+• Strong Kubernetes and Linux fundamentals; has run production clusters on at least one major cloud
+
+• Hands-on with Terraform / OpenTofu and GitOps (ArgoCD or Flux)
+
+• Has built security automation, not only operated tools: policy-as-code, secrets rotation, CI/CD security gates or detection pipelines
+
+• Working knowledge of IAM, network security, TLS and secrets management across clouds
+
+• Scripting and tooling in Python or Go
+
+• Has been through security audits and knows what evidence auditors need
+
+• Has built or used AI-based automation in infrastructure or security work, and understands the risks of AI agents: prompt injection, over-broad permissions, unreviewed actions
+
+• Nice to have: Vault, SPIFFE / SPIRE, Falco or Tetragon, Cloudflare WAF, incident response lead experience, multi-cloud experience
+
+
+================================================================================
+JOB 4
+================================================================================
+Company: sarvam
+Title: Software Development Engineer 2, API Platform
+Location: Bengaluru
+Salary: None
+Employment type: FullTime
+Workplace type: OnSite
+Remote: False
+URL: https://jobs.ashbyhq.com/sarvam/fd9ca9f7-c546-4264-acc6-ee4e58c0e693
+
+JOB DESCRIPTION:
+ABOUT THE ROLE
+
+Sarvam's model APIs (LLM, ASR, TTS, Vision, Translate) are how developers and enterprises ship products on our foundation models. Our OpenAI-compatible LLM APIs route every request across multiple model deployments, with streaming, failover, metering, billing, and rate-limiting all part of the same stack. Today it's FastAPI and Python; we're in the middle of rewriting it in Go.
+
+We're hiring a Software Engineer (SDE 2) to own core parts of this platform. The features. The reliability. The performance. This is an IC role.
+
+
+
+WHAT YOU'LL DO
+
+ - Building and evolving the LLM API platform, from the moment a request hits the edge to the response that goes back out
+
+ - The Python→Go rewrite: building services in Go alongside the existing Python stack, without compromising reliability
+
+ - Streaming infrastructure: SSE for Chat Completions and Responses, long-lived connections, clean handling of cancellations and client disconnects
+
+ - Routing and failover: weighted provider chains, retries with backoff, and latency-driven admission control across model deployments
+
+ - Protocol compatibility: keeping the API faithful to the OpenAI spec across inference servers (vLLM, SGLang, Dynamo) that each behave slightly differently
+
+ - The commercial layer: metering, billing, and rate-limiting, engineered to the same bar as the model APIs themselves
+
+ - Performance and reliability for a multi-tenant platform serving long-context agentic and coding workloads
+
+ - Observability (logging, metrics, tracing), so the team can debug production confidently and quickly
+
+ - Integration and load testing: the harness that lets us ship fast without breaking customer-facing APIs
+
+ - Close partnership with the Inference and MLOps teams on production readiness for new model launches
+
+ - Design-first, documentation-first engineering culture within the team: RFCs before code, decisions written down, no tribal knowledge
+
+
+
+WHAT WE'RE LOOKING FOR
+
+ - 3+ years building production backend systems
+
+ - Strong Python in production: asyncio, FastAPI or similar, and services you've built and operated under real load
+
+ - Working knowledge of Go, or a strong willingness to learn it: you'll work in both languages through the rewrite
+
+ - Experience building low-latency, multi-tenant backend services
+
+ - Hands-on experience with streaming systems: SSE or WebSockets, long-lived connections, backpressure
+
+ - Strong PostgreSQL and Redis fundamentals: schema design, query performance, caching, and rate limiting
+
+ - Comfort running services on Kubernetes in production
+
+ - An ownership mindset: you test before you ship, debug production with metrics, logs, and traces, and write the RCA afterwards
+
+
+
+BONUS POINTS
+
+ - Experience serving or integrating LLMs in production, especially OpenAI-compatible APIs
+
+ - Familiarity with inference servers (vLLM, SGLang, Dynamo) and latency metrics such as time to first token and inter-token latency
+
+ - Experience building metering, billing, or usage-based pricing infrastructure
+
+ - Time at an early- or growth-stage startup: comfort with ambiguity, speed, and ownership
+
+
+
+WHY SARVAM?
+
+Sarvam is a fast-moving, high talent-density team building full-stack AI for India, working on problems that push the frontiers of AI with real population-scale impact.
+
+ - Work alongside researchers, engineers, builders, and business leaders who move fast and hold each other to a very high bar
+
+ - High ownership and high impact, from day one
+
+ - Everything we do is AI-first, from the way we build and ship to the way we think about problems
+
+ - You can work on problems that could change how an entire country learns, works, and communicates
+
+If you want to work on problems at the frontier of AI in India, Sarvam is the place to be.
+
+
+================================================================================
+JOB 5
+================================================================================
+Company: sarvam
+Title: Software Development Engineer 3, Samvaad
+Location: Bengaluru
+Salary: None
+Employment type: FullTime
+Workplace type: OnSite
+Remote: False
+URL: https://jobs.ashbyhq.com/sarvam/4c7378a7-6736-4038-b584-f2dc242d756c
+
+JOB DESCRIPTION:
+About Sarvam
+
+Sarvam is building the bedrock of Sovereign AI for India. The company is developing India's full-stack sovereign AI platform, building across research, models, infrastructure and applications with a singular focus on making AI genuinely work for India. Sarvam works with leading enterprises and public institutions and is backed by Lightspeed, Peak XV, and Khosla Ventures. Sarvam partners with India's leading brands, including Tata Capital, SBI Life, CRED, IDFC, and LIC.
+
+About the Role
+
+We are looking for a skilled Backend Engineer to join our Conversational Agents team, building Samvaad — our voice and AI-driven dialogue platform. A day at Samvaad means tackling hard problems, fast feedback, and real impact, all while working with a team that loves tinkering and shipping. You'll design and develop the server-side logic, APIs, and platform orchestration that powers AI conversations for millions of Indians.
+
+What You'll Do
+
+• Build and maintain backend services — scalable APIs (REST/gRPC), fault-tolerant systems, and clean, testable code.
+
+• Design schemas, tune queries (Postgres/NoSQL), manage unstructured data, and apply caching and indexing strategies for performance.
+
+• Deliver reliable releases with full observability — metrics, logs, traces — and ensure backward compatibility.
+
+• Contribute to architecture discussions, resolve scaling and latency bottlenecks, and drive improvements in performance and reliability.
+
+• Champion best practices — enforce coding standards, mentor peers, and stay current with backend and Generative AI technologies.
+
+• Build enterprise-grade software with strong security practices in adherence to privacy and compliance policies.
+
+• Collaborate across teams — integrate models into production, define data contracts with frontend and product, and partner with DevOps for smooth deployments.
+
+What We're Looking For
+
+• 5-8 years of backend development experience, with exposure to distributed systems and container orchestration (Docker, Kubernetes). 
+
+• Demonstrated expertise in Python and Go & Hands-on experience with at least one major cloud platform (AWS, GCP, or Azure).
+
+• Strong knowledge of SQL (Postgres/MySQL) and NoSQL (Cassandra/ScyllaDB), including schema design, query optimisation, and scaling.
+
+• Experience with message brokers (Kafka, RabbitMQ) or streaming systems.
+
+• Proficiency in algorithms, data structures, and asynchronous programming patterns.
+
+• Experience building and scaling WebSocket/gRPC/WebRTC/REST APIs.
+
+• Familiarity with logging, monitoring, and tracing tools (e.g. Prometheus, Grafana, ELK, OpenTelemetry).
+
+• Strong debugging skills with a focus on performance, scalability, and reliability.
+
+• Proven ability to own features end-to-end, review code, and drive process or architecture improvements.
+
+Bonus Points
+
+• End-to-end ownership of the full stack, including frontend technologies such as React, TypeScript, and Next.js.
+
+• Experience setting up CI/CD pipelines for automated testing and deployment.
+
+• Contributions to open-source projects or a strong GitHub portfolio showcasing backend work.
+
+Why Sarvam?
+
+Sarvam is a fast-moving, high talent-density team building full-stack AI for India, working on problems that push the frontiers of AI with real population-scale impact.
+
+• Work alongside researchers, engineers, builders, and business leaders who move fast and hold each other to a very high bar
+
+• High ownership and high impact, from day one
+
+• Everything we do is AI-first, from the way we build and ship to the way we think about problems
+
+• You can work on problems that could change how an entire country learns, works, and communicates
+
+If you want to work on problems at the frontier of AI in India, Sarvam is the place to be.
+
+
+================================================================================
+JOB 6
+================================================================================
+Company: sarvam
+Title: Software Development Engineer 3, Data Infrastructure
+Location: Bengaluru
+Salary: None
+Employment type: FullTime
+Workplace type: OnSite
+Remote: False
+URL: https://jobs.ashbyhq.com/sarvam/98a3eeee-68b8-4555-bdc6-3dd683980343
+
+JOB DESCRIPTION:
+THE ROLE
+
+Sarvam's products produce events, model traces, evals and billing data, and need to read that data back. The Data Platform team builds and runs the central data infrastructure every product uses: ingestion, streaming, the analytical warehouse, transformations, access control and audit.
+
+We are hiring a Software Engineer / Senior Software Engineer (2–5 years of experience) to own this platform end to end. You will design, build and run systems that other teams depend on in production, and make real decisions on database internals, streaming and platform design. Stack: Go/Python, ClickHouse Cloud, Kafka, Avro, Airflow, dbt, Kubernetes, Terraform, AWS.
+
+
+
+WHAT YOU'LL OWN & DO
+
+ - Build and run the ingestion path: the service every product sends events to, Kafka behind it, and the pipes that land data in ClickHouse within seconds. Own schema validation, rate limits, dead-letter handling and the client SDKs.
+
+ - Own the warehouse: ClickHouse Cloud. Design tables for the read path (sorting keys, partitions, materialized views, TTL), separate compute per workload, set per-user limits and per-tenant isolation, and attribute cost to the team that spent it.
+
+ - Build reliable data pipelines and solve data problems: dbt models and Airflow DAGs with the BI engineers, CDC from product databases, sync and backfill jobs that are safe to re-run, and the data problems product teams bring you, such as a late source, a number that doesn't match or a query that has slowed down.
+
+ - Make the platform self-serve: a registry of every dataset with its owner, schema, freshness and access; provisioning and permissions as code.
+
+ - Run it in production: everything as Terraform and Helm with metrics, traces and alerts; be on call; handle incidents end to end, write the RCA and fix the root cause.
+
+ - Grow the platform: new products keep arriving. You will help decide what the platform should do next and build it, whether that is a new source or sink, or a new way for teams to use the data.
+
+
+WHAT WE'RE LOOKING FOR
+
+ - 2–5 years of experience building, shipping and running large-scale, data-intensive systems in production, ideally at a startup where you owned things and were on call for them.
+
+ - Deep expertise in at least one of: an OLAP database (ClickHouse preferred; Druid, BigQuery or Redshift also fine) or Kafka / event streaming. You understand how a columnar store writes, merges and scans data, or how a partitioned log gives ordering and delivery guarantees.
+
+ - Experience with large-scale messaging systems like Kafka or RabbitMQ: partitions, consumer groups, delivery guarantees, backpressure.
+
+ - Good at Go, or good at Python.
+
+ - You know the usual data-system problems: schema evolution, idempotency, backpressure, partitioning, retention and TTL, CDC.
+
+ - You have built or run at least one of: an event pipeline, a transformation layer (dbt, Spark or SQL on Airflow), a provisioning or control-plane service, or a multi-tenant data service with access control.
+
+ - Comfortable with AWS, Kubernetes and Terraform in production.
+
+ - You test before shipping, debug with metrics and traces, write RCAs, and document what you build.
+
+ - Passion for data infrastructure and for enabling others by making their data easier to access.
+
+
+NICE TO HAVE
+
+ - ClickHouse in production: MergeTree, materialized views, projections, quotas, settings profiles, row policies, ClickHouse Cloud.
+
+ - Kafka in depth: MSK, Kafka Connect, schema registry (Glue or Confluent), Avro.
+
+ - dbt and Airflow at scale.
+
+ - Audit or security data systems: append-only logs, integrity checks, tenant isolation.
+
+ - OpenTelemetry, LLM observability (Langfuse or similar), eval pipelines.
+
+ - Built an internal platform that other teams adopted.
+
+
+================================================================================
+JOB 7
+================================================================================
+Company: sarvam
+Title: Software Development Engineer 3, AI & Application Security
+Location: Bengaluru
+Salary: None
+Employment type: FullTime
+Workplace type: OnSite
+Remote: False
+URL: https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91
+
+JOB DESCRIPTION:
+The role
+
+This profile combines the Application Security Engineer and AI Security Engineer requisitions into one: it secures Sarvam's products and API platform from code to runtime, and the models and agents behind them. 
+
+Reports to the Head of Security (CISO) or to Security Engineering Manager. 
+
+Scope
+
+Location and work mode
+
+Bengaluru, hybrid. Business hours; pre-release red-team exercises may compress around launch dates.
+
+Experience
+
+3–6 years in application security or security engineering, with real development experience. For the AI-leaning requisition, an ML or LLM engineering background fine-tuning, RAG, agents - is preferred over classic pentest experience alone.
+
+Must-have skills
+
+ - Secure code review of access checks and data handling, including how applications consume model outputs.
+
+ - SAST and SCA tuning: confirming findings, prioritising fixes, and covering model-serving libraries as well as application code.
+
+ - Web, mobile and API penetration testing - authorisation, business logic and tenant isolation.
+
+ - Threat modelling of data flows and trust boundaries, including model inputs, retrieval and agent tools.
+
+ - AI security testing and evals for prompt injection, sensitive-data leakage and unsafe tool use.
+
+ - Scoped application and AI red teaming that chains weaknesses across the two together, not in isolation.
+
+ - Agent and MCP tool controls: scoped permissions and approvals for sensitive actions.
+
+ - RAG and data-access enforcement at retrieval - the answer must respect the permission, not just the query.
+
+ - Model and artifact security: provenance, integrity, and restricted access to weights.
+
+ - Secure SDLC enablement: coaching developers, and verifying the fix rather than the claim.
+
+ - Security telemetry for policy decisions and tool calls.
+
+ - Release regression checks for prompt, model and tool changes.
+
+Nice-to-haves
+
+ - Scanning third-party models before use, and red-teaming models before release.
+
+ - Guardrail design at an LLM gateway.
+
+ - PII scrubbing in training data.
+
+ - Burp Suite, Semgrep, CodeQL, Garak, PyRIT, promptfoo or similar.
+
+ - OWASP ASVS, OWASP LLM Top 10 and MITRE ATLAS.
+
+ - Running a pentest retainer or a bug-bounty programme.
+
+ - Python and one of Go, TypeScript or Java.
+
+Hard requirements
+
+ - Can write code, not only find bugs in it.
+
+ - Has shipped a security fix or a control into a production codebase.
+
+ - Can explain an attack chain and its business impact to a product owner.
+
+
+================================================================================
+JOB 8
+================================================================================
+Company: sarvam
+Title: Software Development Engineer 3, Governance, Risk and Compliance
+Location: Bengaluru
+Salary: None
+Employment type: FullTime
+Workplace type: OnSite
+Remote: False
+URL: https://jobs.ashbyhq.com/sarvam/b0ece9d4-b18a-4847-aa25-7b7b05982961
+
+JOB DESCRIPTION:
+The role
+
+Two hires who own certifications, privacy and client assurance. The first is a GRC Analyst or Manager. The second is privacy-leaning and grows into the Data Protection Officer that DPDP requires. Together they turn Sarvam's security posture into evidence a bank, a ministry or an EU buyer can accept.
+
+Team and reporting
+
+Both report to the Head of Security (CISO), and work with Legal, the external audit partner and the compliance-platform vendor (Scrut). The privacy hire is expected to be named Data Protection Officer once the DPDP function is stood up. No direct reports at Analyst level; the Manager level may take a small team.
+
+Scope
+
+Location and work mode
+
+Bengaluru, hybrid. Business hours, with occasional calls with EU and US clients or auditors.
+
+Experience
+
+5+ years in information-security GRC, audit or privacy at a technology company. Has taken at least one organisation through SOC 2 Type II or ISO 27001 end to end.
+
+Must-have skills
+
+ - Compliance management: mapping SOC 2, ISO 27001, ISO 42001 and DPDP requirements to controls and tracking gaps.
+
+ - Control testing and evidence collection.
+
+ - Audit and certification readiness, including coordinating auditor requests and stakeholder responses.
+
+ - Risk assessment and a living risk register with treatment plans and approvals.
+
+ - Third-party and vendor risk reviews before onboarding and periodically after.
+
+ - Policy and standards writing with an approval and rollout process.
+
+ - Client security questionnaires and trust-center content.
+
+ - Findings and remediation tracking to closure.
+
+ - Risk reporting to leadership.
+
+Nice-to-haves
+
+ - ISO 42001 or NIST AI RMF exposure.
+
+ - DPDP Act and Rules, GDPR, CERT-In directions, and RBI/SEBI expectations for vendors to banks.
+
+ - A compliance-automation platform (Scrut, Vanta, Drata or similar).
+
+ - CISA, CISM, CIPP/E or ISO 27001 Lead Auditor.
+
+ - Security-awareness programme design.
+
+Hard requirements
+
+ - Can write a policy and an auditor-ready narrative in clear English.
+
+ - Comfortable presenting risk to executives.
+
+ - For the privacy requisition: demonstrable privacy-law knowledge and willingness to be named DPO.
+
+
+================================================================================
+JOB 9
+================================================================================
+Company: sarvam
+Title: Software Development Engineer 2, IT Security
+Location: Bengaluru
+Salary: None
+Employment type: FullTime
+Workplace type: OnSite
+Remote: False
+URL: https://jobs.ashbyhq.com/sarvam/717a3d3c-29b0-4d3e-b8f3-6cec938c0c87
+
+JOB DESCRIPTION:
+The role
+
+ This role owns identity, device trust and email security for a distributed, Mac-first workforce, working hand in hand with IT Operations. This is the person who decides what good looks like for corporate identity and endpoints at Sarvam, and then makes the tooling enforce it.
+
+Team and reporting
+
+Reports to the Head of Security (CISO). Works day to day with the IT Operations team — helpdesk, device provisioning, MDM and SaaS administration. No direct reports; the role is an individual contributor with decision authority over the corporate identity, endpoint and email control set.
+
+Location and work mode
+
+Bengaluru, hybrid. No shifts. Occasional out-of-hours work for incident response or a rollout cutover.
+
+Experience
+
+5+ years in IT security or corporate security engineering, at least 2 of them owning identity or endpoint security for a company of 150–500 people.
+
+Must-have skills
+
+ - Identity and access security: SSO, MFA, conditional access, joiner-mover-leaver and access reviews.
+
+ - Endpoint security for a Mac-first fleet: MDM policy, disk encryption, hardening baselines and EDR.
+
+ - Email and collaboration security: phishing protection, DMARC/DKIM/SPF, and safe-sharing controls for Google Workspace or Microsoft 365.
+
+ - Internal network and remote access: zero-trust access, segmentation and office Wi-Fi.
+
+ - Vulnerability and patch assurance for corporate IT, verifying fixes with IT rather than trusting a closed ticket.
+
+Nice-to-haves
+
+ - JumpCloud or a similar directory/MDM platform.
+
+ - SentinelOne or another EDR.
+
+ - Cloudflare Zero Trust or an SSE platform.
+
+ - Scripting (Python or shell) for automation.
+
+ - Experience producing ISO 27001 or SOC 2 control evidence for IT controls.
+
+Hard requirements
+
+ - Hands-on with at least one MDM and one identity provider in production.
+
+ - Comfortable writing policy and then enforcing it technically.
+
+ - Fluent English.
+
+
+================================================================================
+JOB 10
+================================================================================
+Company: parspec
+Title: Software Engineer - 2 (Backend)
+Location: Hybrid - Bangalore, India
+Salary: None
+Employment type: FullTime
+Workplace type: None
+Remote: None
+URL: https://jobs.ashbyhq.com/parspec/55ae4708-5bca-4b9f-b3d4-c9f75ca288d5
+
+JOB DESCRIPTION:
+ABOUT PARSPEC
+
+Founded in 2021, Parspec is revolutionizing material procurement for the $13 trillion USD construction industry by digitizing and organizing the industry's product data. Our proprietary AI technology maintains a current and comprehensive catalogue of millions of products, enabling our customers to identify products that best meet their needs - instantly. Trusted by top designers, builders, distributors and sales agents and backed by leading venture investors, Parspec is paving the way for a more innovative, connected, and sustainable future in construction.
+
+Join us in building transformative technology that reshapes one of the world’s oldest and largest industries.
+
+
+
+
+THE OPPORTUNITY
+
+We are seeking a dynamic and experienced Software Engineer to join Parspec's talented engineering team. In this pivotal role, you will blend backend system design expertise, coding proficiency, project leadership, cross-functional collaboration, and mentoring. As a Software Engineer, you will drive the delivery of innovative features while ensuring robustness, scalability, and seamless integration with Parspec's AI-powered platform.
+
+You will collaborate closely with Product, Frontend, and AI teams to transform feature ideas into reliable solutions, actively participating in the product lifecycle from estimation to production deployment and ongoing support.
+
+
+
+
+WHAT YOU WILL ACHIEVE AND KEY RESPONSIBILITIES
+
+
+
+
+FEATURE DEVELOPMENT
+
+ - Design, develop, and maintain backend systems (including APIs and messaging solutions) to support new features while ensuring modular code design and maintainability.
+
+
+PERFORMANCE OPTIMIZATION
+
+ - Implement design patterns to create systems that deliver high performance with sub-second latency.
+
+
+SYSTEM SCALABILITY
+
+ - Build backend systems capable of scaling efficiently to meet increasing user demands.
+
+AI Inference Infrastructure
+
+ - Partner with the AI team to deploy, scale, and optimize model inference services in production, balancing latency, throughput, and cost across CPU and GPU workloads.
+
+
+PROJECT LEADERSHIP
+
+ - Lead feature/project lifecycles from estimation to delivery by collaborating with cross-functional teams.
+
+
+SYSTEM DESIGN
+
+ - Architect and optimize distributed backend systems for low latency, high availability, and maintainability.
+
+
+TEAM COLLABORATION
+
+ - Act as the key point of coordination between Frontend, AI, and Backend teams to deliver cohesive features.
+
+
+CODE OWNERSHIP
+
+ - Maintain high standards of code quality through reviews, modular design, and adherence to best practices.
+
+
+INFRASTRUCTURE MANAGEMENT
+
+ - Deploy, maintain, and optimize backend services and infrastructure on AWS/GCP platforms.
+
+
+TESTING & DEBUGGING
+
+ - Ensure thorough testing of features while tackling debugging challenges in production systems.
+
+
+
+
+WHY THIS MATTERS
+
+Your contributions will be instrumental in building scalable backend systems that power Parspec’s AI-driven platform. By delivering high-quality solutions and optimizing infrastructure, you will drive innovation in construction technology while enabling seamless user experiences for a rapidly growing market.
+
+
+
+
+WHO YOU ARE
+
+You are a skilled backend engineer with 3+ years of experience who thrives in fast-paced environments. You have a proven track record of leading technical projects while collaborating across teams to deliver impactful results.
+
+
+
+
+MINIMUM QUALIFICATIONS
+
+ - Proficiency in backend software development using Python, Golang, or similar object-oriented languages.
+
+ - Strong understanding of RESTful APIs, service-oriented architecture (SOA), and microservice architectures.
+
+ - Hands-on experience with MySQL databases (schema design and query optimization).
+
+ - Experience deploying and managing services on AWS/GCP platforms.
+
+ - Familiarity with containerization tools like Docker and CI/CD pipelines.
+
+ - Skilled in performance optimization and debugging within distributed systems.
+
+ - Proven ability to lead technical projects and mentor junior team members effectively.
+
+
+
+
+PREFERRED QUALIFICATIONS
+
+ 1. Exposure to AI/ML pipelines and Elasticsearch integration.
+
+ 2. Experience serving ML/LLM models in production using inference frameworks such as NVIDIA Triton, vLLM, TorchServe, or ONNX Runtime, including request batching, autoscaling, and latency/throughput tuning.
+
+ 3. Working knowledge of GPU hardware (eg. NVIDIA T4, L4, A10G, A100/H100): How memory, compute, and precision (FP16/INT8) trade off against cost per inference, and familiarity with optimizations like tensorRT, quantization, and GPU utilisation monitoring.
+
+
+
+
+WHAT WE OFFER
+
+ - Competitive salary and benefits, including family insurance coverage, free health teleconsultations, and learning/upskilling budgets
+
+ - Equity in the company
+
+ - Flexible hours and a hybrid work setup
+
+ - Unlimited PTO
+
+ - Opportunity to grow with a fast-scaling company transforming a large market
+
+ - Preferred Location: Bellandur, Bengaluru, with regular in-office presence
+
+ 
+
+
+JOIN US
+
+At Parspec, we recognize that traditional job descriptions don’t always capture the full range of your unique abilities-and that’s perfectly okay. You may not meet every requirement, but if you bring a mix of experiences, fresh perspectives, and a passion that aligns with our mission, we want to hear from you!
+
+The Parspec team believes that varied backgrounds drive better outcomes and fuel innovation. We are a team of self-starters that lead from every seat. We think big, set a standard of excellence and are committed to diversity and a discrimination-free workplace. We welcome applicants from all walks of life to join us and help shape the future at Parspec.
+
+
+
+HOW TO APPLY
+
+Submit your application and resume highlighting your achievements. Apply now and help drive transformative change in one of the world’s oldest and largest industries!
+
+
+================================================================================
+JOB 11
+================================================================================
+Company: parspec
+Title: Software Engineer - 1 (Backend)
+Location: Hybrid - Bangalore, India
+Salary: None
+Employment type: FullTime
+Workplace type: None
+Remote: None
+URL: https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b
+
+JOB DESCRIPTION:
+ABOUT PARSPEC
+
+Founded in 2021, Parspec is revolutionizing material procurement for the $13 trillion USD construction industry by digitizing and organizing the industry's product data. Our proprietary AI technology maintains a current and comprehensive catalogue of millions of products, enabling our customers to identify products that best meet their needs - instantly. Trusted by top designers, builders, distributors and sales agents and backed by leading venture investors, Parspec is paving the way for a more innovative, connected, and sustainable future in construction.
+
+Join us in building transformative technology that reshapes one of the world’s oldest and largest industries.
+
+ 
+
+
+THE OPPORTUNITY
+
+We are seeking a dynamic and experienced Software Engineer to join Parspec's talented engineering team. In this pivotal role, you will blend backend system design expertise, coding proficiency, project leadership, cross-functional collaboration, and mentoring. As a Software Engineer, you will drive the delivery of innovative features while ensuring robustness, scalability, and seamless integration with Parspec's AI-powered platform.
+
+You will collaborate closely with Product, Frontend, and AI teams to transform feature ideas into reliable solutions, actively participating in the product lifecycle from estimation to production deployment and ongoing support.
+
+ 
+
+
+WHAT YOU WILL ACHIEVE AND KEY RESPONSIBILITIES
+
+ 
+
+
+FEATURE DEVELOPMENT
+
+ - Design, develop, and maintain backend systems (including APIs and messaging solutions) to support new features while ensuring modular code design and maintainability.
+
+
+PERFORMANCE OPTIMIZATION
+
+ - Implement design patterns to create systems that deliver high performance with sub-second latency.
+
+
+SYSTEM SCALABILITY
+
+ - Build backend systems capable of scaling efficiently to meet increasing user demands.
+
+AI Inference Infrastructure
+
+ - Partner with the AI team to deploy, scale, and optimize model inference services in production, balancing latency, throughput, and cost across CPU and GPU workloads.
+
+
+PROJECT LEADERSHIP
+
+ - Lead feature/project lifecycles from estimation to delivery by collaborating with cross-functional teams.
+
+
+SYSTEM DESIGN
+
+ - Architect and optimize distributed backend systems for low latency, high availability, and maintainability.
+
+
+TEAM COLLABORATION
+
+ - Act as the key point of coordination between Frontend, AI, and Backend teams to deliver cohesive features.
+
+
+CODE OWNERSHIP
+
+ - Maintain high standards of code quality through reviews, modular design, and adherence to best practices.
+
+
+INFRASTRUCTURE MANAGEMENT
+
+ - Deploy, maintain, and optimize backend services and infrastructure on AWS/GCP platforms.
+
+
+TESTING & DEBUGGING
+
+ - Ensure thorough testing of features while tackling debugging challenges in production systems.
+
+ 
+
+
+WHY THIS MATTERS
+
+Your contributions will be instrumental in building scalable backend systems that power Parspec’s AI-driven platform. By delivering high-quality solutions and optimizing infrastructure, you will drive innovation in construction technology while enabling seamless user experiences for a rapidly growing market.
+
+ 
+
+
+WHO YOU ARE
+
+You are a skilled backend engineer with 1+ years of experience who thrives in fast-paced environments and has experience working in a start-up. You have a proven track record of leading technical projects while collaborating across teams to deliver impactful results.
+
+ 
+
+
+MINIMUM QUALIFICATIONS
+
+ - Proficiency in backend software development using Python, Golang, or similar object-oriented languages.
+
+ - Strong understanding of RESTful APIs, service-oriented architecture (SOA), and microservice architectures.
+
+ - Hands-on experience with MySQL databases (schema design and query optimization).
+
+ - Experience deploying and managing services on AWS/GCP platforms.
+
+ - Familiarity with containerization tools like Docker and CI/CD pipelines.
+
+ - Skilled in performance optimization and debugging within distributed systems.
+
+ - Proven ability to lead technical projects and mentor junior team members effectively.
+
+ 
+
+
+PREFERRED QUALIFICATIONS
+
+ 1. Exposure to AI/ML pipelines and Elasticsearch integration.
+
+ 2. Experience serving ML/LLM models in production using inference frameworks such as NVIDIA Triton, vLLM, TorchServe, or ONNX Runtime, including request batching, autoscaling, and latency/throughput tuning.
+
+ 3. Working knowledge of GPU hardware (eg. NVIDIA T4, L4, A10G, A100/H100): How memory, compute, and precision (FP16/INT8) trade off against cost per inference, and familiarity with optimizations like tensorRT, quantization, and GPU utilisation monitoring.
+
+ 
+
+
+WHAT WE OFFER
+
+ - Competitive salary and benefits, including family insurance coverage, free health teleconsultations, and learning/upskilling budgets
+
+ - Equity in the company
+
+ - Flexible hours and a hybrid work setup
+
+ - Unlimited PTO
+
+ - Opportunity to grow with a fast-scaling company transforming a large market
+
+ - Preferred Location: Bellandur, Bengaluru, with regular in-office presence
+
+ 
+
+
+JOIN US
+
+At Parspec, we recognize that traditional job descriptions don’t always capture the full range of your unique abilities-and that’s perfectly okay. You may not meet every requirement, but if you bring a mix of experiences, fresh perspectives, and a passion that aligns with our mission, we want to hear from you!
+
+The Parspec team believes that varied backgrounds drive better outcomes and fuel innovation. We are a team of self-starters that lead from every seat. We think big, set a standard of excellence and are committed to diversity and a discrimination-free workplace. We welcome applicants from all walks of life to join us and help shape the future at Parspec.
+
+
+
+HOW TO APPLY
+
+Submit your application and resume highlighting your achievements. Apply now and help drive transformative change in one of the world’s oldest and largest industries!
+
+
+================================================================================
+JOB 12
+================================================================================
+Company: outmarket
+Title: Platform Engineer
+Location: Remote US | Remote India
+Salary: None
+Employment type: FullTime
+Workplace type: Remote
+Remote: True
+URL: https://jobs.ashbyhq.com/outmarket/ab2be675-76ac-44b3-98ed-d59f5285b4f9
+
+JOB DESCRIPTION:
+ABOUT THE ROLE
+We are hiring a Platform Engineer to own the runtime our entire product sits on: infrastructure, orchestration, CI/CD, observability, and developer experience. You keep an AI-native, multi-tenant platform reliable, fast, and easy to build on.
+
+WHY THIS ROLE
+
+ - Own the foundation the whole product and team depend on.
+
+ - Shape reliability, performance, and cost for a multi-tenant AI platform.
+
+ - Multiply every engineer’s output through better tooling and infrastructure.
+
+WHAT YOU’LL DO
+
+ - Own Kubernetes (GKE), infrastructure-as-code (Terraform), and our cloud (GCP) footprint.
+
+ - Build and operate CI/CD, observability (logs, metrics, traces), and orchestration (Temporal, gateway/Kong).
+
+ - Improve reliability, performance, and cost across services and the data plane’s infrastructure.
+
+ - Strengthen multi-tenant provisioning reliability and internal developer experience.
+
+ - Lead on-call practices and incident response.
+
+WHAT WE’RE LOOKING FOR
+
+ - 4+ years in platform/infrastructure/DevOps/SRE with production ownership.
+
+ - Strong Kubernetes, Terraform, and a major cloud (GCP/AWS).
+
+ - Solid CI/CD and observability experience, plus scripting in Python or Go.
+
+ - A reliability mindset and calm under incidents.
+
+BONUS IF YOU HAVE
+
+ - Multi-tenant SaaS or data-platform infrastructure experience.
+
+ - Temporal, Kong/API gateway, or ClickHouse operations experience.
+
+
+================================================================================
+JOB 13
+================================================================================
+Company: outmarket
+Title: Software Engineer
+Location: Remote US | Remote India
+Salary: None
+Employment type: FullTime
+Workplace type: Remote
+Remote: True
+URL: https://jobs.ashbyhq.com/outmarket/10a2487a-1594-4400-8404-9ad2e96eb253
+
+JOB DESCRIPTION:
+ABOUT OUTMARKET
+
+Outmarket is the AI platform for insurance, trusted by more than 250 brokerages to run the work their business depends on. Commercial insurance still runs on dense documents and slow, manual workflows, and that is exactly what we automate: quote comparisons, coverage gap and tower analysis, policy review, and proposal generation, all grounded in our customers’ own data and source-cited so teams can trust the output.
+
+The impact is concrete. Teams save 12 to 15 hours per person every week, cut errors by roughly 65 percent, and win more business, all on infrastructure that is SOC 2 Type II certified, single-tenant, and never used to train AI models. We are an AI-first company in both what we build and how we work, shipping quickly and in close partnership with the agencies that rely on us.
+
+WHAT YOU’LL GET
+
+ - A high-impact role with ownership from day one.
+
+ - Competitive compensation and meaningful equity.
+
+ - Direct collaboration with founders and real users.
+
+ - Remote-first flexibility.
+
+ - The opportunity to help build an AI-native product from the ground up.
+
+ABOUT THE ROLE
+We are hiring a Software Engineer to build AI-powered features across our product and technical stack. You will work on real customer workflows, from AI and backend systems to product experiences, with strong support from a senior team.
+
+WHY THIS ROLE
+
+ - Build features that directly affect real customer workflows and outcomes.
+
+ - Work across a broad technical stack in an AI-native environment.
+
+ - Grow quickly with mentorship from founders and experienced engineers.
+
+WHAT YOU’LL DO
+
+ - Build product features powered by LLMs, including retrieval-augmented generation (RAG), embeddings and semantic search, prompt design, structured output, and tool-using agents.
+
+ - Work hands-on with the mechanics of AI systems: chunking and embedding documents, vector stores and retrieval, context construction, and evaluating output quality.
+
+ - Build the backend services, data pipelines, and product UI that turn these AI capabilities into reliable, production-grade features.
+
+ - Turn messy real-world insurance data into trustworthy, source-cited product capabilities.
+
+ - Collaborate across product, sales, and customer success to ship high-leverage work.
+
+WHAT WE’RE LOOKING FOR
+
+ - 1 to 3 years of software engineering experience (or equivalent), with strong fundamentals.
+
+ - Proficiency in Python and/or TypeScript and comfort with SQL.
+
+ - A real understanding of how modern AI systems work under the hood: LLMs and prompting, tokens and context windows, embeddings and vector search, RAG, and basic evaluation of model output.
+
+ - Genuine interest in applied AI and a desire to go deep on the domain.
+
+ - Strong ownership and comfort in a fast-moving environment.
+
+BONUS IF YOU HAVE
+
+ - Hands-on experience with LLM orchestration and RAG tooling (for example LangChain, LlamaIndex, or similar) and vector databases (for example pgvector, Pinecone, or Weaviate).
+
+ - Experience building agents, tool/function calling, or evaluation and prompt-testing pipelines.
+
+ - Experience with React, Postgres, or cloud platforms, or with document-heavy data.
+
+
+================================================================================
+JOB 14
+================================================================================
+Company: granica
+Title: Software Engineer, Data Platform (Bengaluru)
+Location: Bengaluru Urban
+Salary: None
+Employment type: FullTime
+Workplace type: None
+Remote: None
+URL: https://jobs.ashbyhq.com/granica/8712e354-0bd6-4706-8d30-45b6ff4bf7d4
+
+JOB DESCRIPTION:
+Join Granica’s core engineering team to design and scale systems powering data workflows, automation, and analytics. This is a deep engineering role—not feature delivery.
+
+
+
+
+WHAT YOU’LL DO-
+
+ - Build backend APIs and scalable data pipelines (Python, PySpark).
+
+ - Work with modern data lakehouse/warehouse tech (Iceberg, Delta Lake, Snowflake, Databricks).
+
+ - Orchestrate workflows (Airflow) and optimize big data frameworks.
+
+ - Manage infra as code (Terraform) and ensure reliability with monitoring/logging.
+
+ - Collaborate across teams and with customers to solve complex data challenges and design seamless integration solutions.
+
+ - Drive best practices in scalability, reliability, and cost efficiency.
+
+
+WHAT WE'RE LOOKING FOR-
+
+ - 5+ years in software/data engineering or infrastructure roles
+
+ - Strong Python skills (backend APIs a plus)
+
+ - Proven ability to build scalable data pipelines from scratch
+
+ - Hands-on with Apache Iceberg/Delta Lake + Snowflake/Databricks
+
+ - Workflow orchestration expertise (Airflow, Luigi, etc.)
+
+ - Big data frameworks experience (Spark, Hadoop)
+
+ - Familiar with monitoring/analytics tools (Prometheus, Grafana, ELK, Datadog)
+
+ - Skilled in designing scalable, reliable, cost-efficient systems
+
+ - Experience with large-scale distributed data architectures
+
+ - Thrives in fast-paced startup environments
+
+ - Excellent problem-solving, communication, and customer-facing skills
+
+
+NICE-TO-HAVES:
+
+ - Hands-on experience with Terraform or other infrastructure-as-code tools.
+
+ - Familiarity with security and privacy best practices in data processing pipelines.
+
+ - Exposure to cloud platforms (AWS, GCP, Azure) and containerisation (Docker, Kubernetes).
+
+
+COMPENSATION & BENEFITS
+
+ - Competitive salary, meaningful equity, and performance bonus for top performers
+
+ - 401(k) with company match, comprehensive health coverage, and unlimited PTO
+
+ - Daily catered meals in our Mountain View office
+
+ - Support for research, publication, and conference participation
+
+
+
+At Granica, you'll help build the next generation of enterprise AI—from exabyte-scale data infrastructure, Large Tabular Models (LTMs), and stateful AI agents. Together, we're creating the infrastructure that enables enterprises to own their data, own the intelligence built on it, and scale both efficiently.
+
+ 
+
+

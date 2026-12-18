@@ -1,0 +1,70 @@
+{
+    "name": "Beulah Ranjan",
+    "email": "beulahranjan@gmail.com",
+    "phone": "",
+    "education": [
+        {
+            "year": 2021,
+            "degree": "B.Tech CSE",
+            "institute": "XIM University",
+            "cgpa_or_percentage": "8.34/10"
+        },
+        {
+            "year": 2021,
+            "degree": "ISC(XII)",
+            "institute": "Spicer Higher Secondary School, Pune",
+            "cgpa_or_percentage": "92.75%"
+        },
+        {
+            "year": 2019,
+            "degree": "ICSE(X)",
+            "institute": "Spicer Higher Secondary School, Pune",
+            "cgpa_or_percentage": "86.4%"
+        }
+    ],
+    "skills": [
+        "Data Structures & Algorithms",
+        "Object-Oriented Programming",
+        "Database Management Systems",
+        "Operating Systems",
+        "Computer Networks",
+        "System Design",
+        "Authentication",
+        "Load Balancing",
+        "Debugging",
+        "Testing",
+        "Problem Solving",
+        "REST APIs",
+        "Socket.IO",
+        "NGINX",
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Postman",
+        "BullMQ"
+    ],
+    "experience_level": "junior",
+    "work_experience": [
+        {
+            "role": "Full Stack Developer Intern",
+            "company": "Startup",
+            "dates": "April 2024 - May 2024",
+            "brief": "Collaborated with team members to develop and maintain a full-stack social media application using React Native."
+        }
+    ],
+    "projects": [
+        {
+            "name": "AI Job Search & Auto-Apply Agent",
+            "dates": "Nov 2026 - Present"
+        },
+        {
+            "name": "AI Research Assistant",
+            "dates": "Sept 2026 - Oct 2026"
+        }
+    ],
+    "preferred_roles": [
+        "Junior Full Stack Developer",
+        "Full Stack Developer",
+        "Junior Developer"
+    ]
+}

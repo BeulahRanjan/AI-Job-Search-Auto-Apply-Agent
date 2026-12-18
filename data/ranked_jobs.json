@@ -1,0 +1,519 @@
+{
+    "total_jobs": 13,
+    "eligible": 0,
+    "manual_review": 1,
+    "excluded": 12,
+    "jobs": [
+        {
+            "company": "parspec",
+            "title": "Software Engineer - 1 (Backend)",
+            "location": "Hybrid - Bangalore, India",
+            "url": "https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 1,
+                "requirement": "1+ years",
+                "status": "found"
+            },
+            "experience_status": "potential_experience_gap",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "requires_manual_review",
+            "salary_details": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}",
+            "matched_skills": [
+                "REST APIs",
+                "MySQL"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Go",
+                "Docker",
+                "AWS",
+                "GCP",
+                "LLMs",
+                "CI/CD"
+            ],
+            "skills_match_percentage": 22.22,
+            "review_priority": "medium",
+            "decision": "manual_review",
+            "reasons": [
+                "Experience requirement needs manual verification.",
+                "Salary needs manual verification.",
+                "Matching skills: REST APIs, MySQL.",
+                "Missing skills: Go, Docker, AWS, GCP, LLMs, CI/CD.",
+                "Skills currently being learned: Python."
+            ]
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 3, Samvaad",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/4c7378a7-6736-4038-b584-f2dc242d756c",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 5,
+                "requirement": "5-8 years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "requires_manual_review",
+            "salary_details": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}",
+            "matched_skills": [
+                "JavaScript",
+                "React.js",
+                "REST APIs",
+                "MySQL"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "TypeScript",
+                "PostgreSQL",
+                "Kubernetes",
+                "Docker",
+                "AWS",
+                "Azure",
+                "GCP",
+                "Kafka",
+                "CI/CD"
+            ],
+            "skills_match_percentage": 28.57,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary needs manual verification.",
+                "Matching skills: JavaScript, React.js, REST APIs, MySQL.",
+                "Missing skills: TypeScript, PostgreSQL, Kubernetes, Docker, AWS, Azure, GCP, Kafka, CI/CD.",
+                "Skills currently being learned: Python."
+            ]
+        },
+        {
+            "company": "parspec",
+            "title": "Software Engineer - 2 (Backend)",
+            "location": "Hybrid - Bangalore, India",
+            "url": "https://jobs.ashbyhq.com/parspec/55ae4708-5bca-4b9f-b3d4-c9f75ca288d5",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 3,
+                "requirement": "3+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "requires_manual_review",
+            "salary_details": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}",
+            "matched_skills": [
+                "REST APIs",
+                "MySQL"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Go",
+                "Docker",
+                "AWS",
+                "GCP",
+                "LLMs",
+                "CI/CD"
+            ],
+            "skills_match_percentage": 22.22,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary needs manual verification.",
+                "Matching skills: REST APIs, MySQL.",
+                "Missing skills: Go, Docker, AWS, GCP, LLMs, CI/CD.",
+                "Skills currently being learned: Python."
+            ]
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 3, AI & Application Security",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 3,
+                "requirement": "3-6 years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "requires_manual_review",
+            "salary_details": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}",
+            "matched_skills": [
+                "Java"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python",
+                "RAG"
+            ],
+            "missing_skills": [
+                "TypeScript",
+                "LLMs"
+            ],
+            "skills_match_percentage": 20.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary needs manual verification.",
+                "Matching skills: Java.",
+                "Missing skills: TypeScript, LLMs.",
+                "Skills currently being learned: Python, RAG."
+            ]
+        },
+        {
+            "company": "meesho",
+            "title": "Software Development Engineer III Data",
+            "location": "Bangalore, Karnataka",
+            "url": "https://jobs.lever.co/meesho/7bb1de7e-8756-412b-8c71-0ba40863edc8",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": null,
+                "requirement": "Not clearly specified",
+                "status": "not_specified"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Software Development Engineer III Data"
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [],
+            "skills_match_percentage": null,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified."
+            ]
+        },
+        {
+            "company": "meesho",
+            "title": "Software Development Engineer III DevOps",
+            "location": "Bangalore, Karnataka",
+            "url": "https://jobs.lever.co/meesho/60e0d986-abe8-42ee-b172-0d9aecb307b7",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": null,
+                "requirement": "Not clearly specified",
+                "status": "not_specified"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Software Development Engineer III DevOps"
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [],
+            "skills_match_percentage": null,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified."
+            ]
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 2, Model API Platform",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/0371342b-5cb8-487b-9310-4d0eb5b37f47",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 4,
+                "requirement": "4-6 years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "requires_manual_review",
+            "salary_details": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}",
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "PostgreSQL",
+                "Redis",
+                "Go",
+                "Kubernetes",
+                "LLMs",
+                "CI/CD"
+            ],
+            "skills_match_percentage": 0.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary needs manual verification.",
+                "Missing skills: PostgreSQL, Redis, Go, Kubernetes, LLMs, CI/CD.",
+                "Skills currently being learned: Python."
+            ]
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 3, Infrastructure Security (DevSecOps)",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/1dd07b8b-0c0b-422a-8ff4-c99bdc5add68",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 5,
+                "requirement": "5-9 years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "requires_manual_review",
+            "salary_details": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}",
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Kubernetes",
+                "AWS",
+                "Azure",
+                "GCP",
+                "Terraform",
+                "CI/CD"
+            ],
+            "skills_match_percentage": 0.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary needs manual verification.",
+                "Missing skills: Kubernetes, AWS, Azure, GCP, Terraform, CI/CD.",
+                "Skills currently being learned: Python."
+            ]
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 2, API Platform",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 3,
+                "requirement": "3+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "requires_manual_review",
+            "salary_details": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}",
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "PostgreSQL",
+                "Redis",
+                "Kubernetes",
+                "LLMs"
+            ],
+            "skills_match_percentage": 0.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary needs manual verification.",
+                "Missing skills: PostgreSQL, Redis, Kubernetes, LLMs.",
+                "Skills currently being learned: Python."
+            ]
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 3, Data Infrastructure",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/98a3eeee-68b8-4555-bdc6-3dd683980343",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 2,
+                "requirement": "2-5 years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "requires_manual_review",
+            "salary_details": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}",
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Kubernetes",
+                "AWS",
+                "Kafka",
+                "Terraform",
+                "Spark",
+                "Airflow",
+                "LLMs"
+            ],
+            "skills_match_percentage": 0.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary needs manual verification.",
+                "Missing skills: Kubernetes, AWS, Kafka, Terraform, Spark, Airflow, LLMs.",
+                "Skills currently being learned: Python."
+            ]
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 3, Governance, Risk and Compliance",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/b0ece9d4-b18a-4847-aa25-7b7b05982961",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 5,
+                "requirement": "5+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "requires_manual_review",
+            "salary_details": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}",
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [],
+            "skills_match_percentage": null,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary needs manual verification."
+            ]
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 2, IT Security",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/717a3d3c-29b0-4d3e-b8f3-6cec938c0c87",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 5,
+                "requirement": "5+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "requires_manual_review",
+            "salary_details": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}",
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [],
+            "skills_match_percentage": 0.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary needs manual verification.",
+                "Skills currently being learned: Python."
+            ]
+        },
+        {
+            "company": "granica",
+            "title": "Software Engineer, Data Platform (Bengaluru)",
+            "location": "Bengaluru Urban",
+            "url": "https://jobs.ashbyhq.com/granica/8712e354-0bd6-4706-8d30-45b6ff4bf7d4",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 5,
+                "requirement": "5+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "requires_manual_review",
+            "salary_details": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}",
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Kubernetes",
+                "Docker",
+                "AWS",
+                "Azure",
+                "GCP",
+                "Terraform",
+                "PySpark",
+                "Spark",
+                "Airflow"
+            ],
+            "skills_match_percentage": 0.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary needs manual verification.",
+                "Missing skills: Kubernetes, Docker, AWS, Azure, GCP, Terraform, PySpark, Spark, Airflow.",
+                "Skills currently being learned: Python."
+            ]
+        }
+    ]
+}

@@ -1,0 +1,344 @@
+{
+    "total_jobs_analyzed": 13,
+    "jobs": [
+        {
+            "company": "meesho",
+            "title": "Software Development Engineer III Data",
+            "location": "Bangalore, Karnataka",
+            "url": "https://jobs.lever.co/meesho/7bb1de7e-8756-412b-8c71-0ba40863edc8",
+            "required_skills_detected": [],
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [],
+            "match_percentage": null
+        },
+        {
+            "company": "meesho",
+            "title": "Software Development Engineer III DevOps",
+            "location": "Bangalore, Karnataka",
+            "url": "https://jobs.lever.co/meesho/60e0d986-abe8-42ee-b172-0d9aecb307b7",
+            "required_skills_detected": [],
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [],
+            "match_percentage": null
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 2, Model API Platform",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/0371342b-5cb8-487b-9310-4d0eb5b37f47",
+            "required_skills_detected": [
+                "Python",
+                "PostgreSQL",
+                "Redis",
+                "Go",
+                "Kubernetes",
+                "LLMs",
+                "CI/CD"
+            ],
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "PostgreSQL",
+                "Redis",
+                "Go",
+                "Kubernetes",
+                "LLMs",
+                "CI/CD"
+            ],
+            "match_percentage": 0.0
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 3, Infrastructure Security (DevSecOps)",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/1dd07b8b-0c0b-422a-8ff4-c99bdc5add68",
+            "required_skills_detected": [
+                "Python",
+                "Kubernetes",
+                "AWS",
+                "Azure",
+                "GCP",
+                "Terraform",
+                "CI/CD"
+            ],
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Kubernetes",
+                "AWS",
+                "Azure",
+                "GCP",
+                "Terraform",
+                "CI/CD"
+            ],
+            "match_percentage": 0.0
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 2, API Platform",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
+            "required_skills_detected": [
+                "Python",
+                "PostgreSQL",
+                "Redis",
+                "Kubernetes",
+                "LLMs"
+            ],
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "PostgreSQL",
+                "Redis",
+                "Kubernetes",
+                "LLMs"
+            ],
+            "match_percentage": 0.0
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 3, Samvaad",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/4c7378a7-6736-4038-b584-f2dc242d756c",
+            "required_skills_detected": [
+                "JavaScript",
+                "TypeScript",
+                "Python",
+                "React.js",
+                "REST APIs",
+                "MySQL",
+                "PostgreSQL",
+                "Kubernetes",
+                "Docker",
+                "AWS",
+                "Azure",
+                "GCP",
+                "Kafka",
+                "CI/CD"
+            ],
+            "matched_skills": [
+                "JavaScript",
+                "React.js",
+                "REST APIs",
+                "MySQL"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "TypeScript",
+                "PostgreSQL",
+                "Kubernetes",
+                "Docker",
+                "AWS",
+                "Azure",
+                "GCP",
+                "Kafka",
+                "CI/CD"
+            ],
+            "match_percentage": 28.57
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 3, Data Infrastructure",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/98a3eeee-68b8-4555-bdc6-3dd683980343",
+            "required_skills_detected": [
+                "Python",
+                "Kubernetes",
+                "AWS",
+                "Kafka",
+                "Terraform",
+                "Spark",
+                "Airflow",
+                "LLMs"
+            ],
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Kubernetes",
+                "AWS",
+                "Kafka",
+                "Terraform",
+                "Spark",
+                "Airflow",
+                "LLMs"
+            ],
+            "match_percentage": 0.0
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 3, AI & Application Security",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91",
+            "required_skills_detected": [
+                "Java",
+                "TypeScript",
+                "Python",
+                "LLMs",
+                "RAG"
+            ],
+            "matched_skills": [
+                "Java"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python",
+                "RAG"
+            ],
+            "missing_skills": [
+                "TypeScript",
+                "LLMs"
+            ],
+            "match_percentage": 20.0
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 3, Governance, Risk and Compliance",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/b0ece9d4-b18a-4847-aa25-7b7b05982961",
+            "required_skills_detected": [],
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [],
+            "match_percentage": null
+        },
+        {
+            "company": "sarvam",
+            "title": "Software Development Engineer 2, IT Security",
+            "location": "Bengaluru",
+            "url": "https://jobs.ashbyhq.com/sarvam/717a3d3c-29b0-4d3e-b8f3-6cec938c0c87",
+            "required_skills_detected": [
+                "Python"
+            ],
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [],
+            "match_percentage": 0.0
+        },
+        {
+            "company": "parspec",
+            "title": "Software Engineer - 2 (Backend)",
+            "location": "Hybrid - Bangalore, India",
+            "url": "https://jobs.ashbyhq.com/parspec/55ae4708-5bca-4b9f-b3d4-c9f75ca288d5",
+            "required_skills_detected": [
+                "Python",
+                "REST APIs",
+                "MySQL",
+                "Go",
+                "Docker",
+                "AWS",
+                "GCP",
+                "LLMs",
+                "CI/CD"
+            ],
+            "matched_skills": [
+                "REST APIs",
+                "MySQL"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Go",
+                "Docker",
+                "AWS",
+                "GCP",
+                "LLMs",
+                "CI/CD"
+            ],
+            "match_percentage": 22.22
+        },
+        {
+            "company": "parspec",
+            "title": "Software Engineer - 1 (Backend)",
+            "location": "Hybrid - Bangalore, India",
+            "url": "https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b",
+            "required_skills_detected": [
+                "Python",
+                "REST APIs",
+                "MySQL",
+                "Go",
+                "Docker",
+                "AWS",
+                "GCP",
+                "LLMs",
+                "CI/CD"
+            ],
+            "matched_skills": [
+                "REST APIs",
+                "MySQL"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Go",
+                "Docker",
+                "AWS",
+                "GCP",
+                "LLMs",
+                "CI/CD"
+            ],
+            "match_percentage": 22.22
+        },
+        {
+            "company": "granica",
+            "title": "Software Engineer, Data Platform (Bengaluru)",
+            "location": "Bengaluru Urban",
+            "url": "https://jobs.ashbyhq.com/granica/8712e354-0bd6-4706-8d30-45b6ff4bf7d4",
+            "required_skills_detected": [
+                "Python",
+                "Kubernetes",
+                "Docker",
+                "AWS",
+                "Azure",
+                "GCP",
+                "Terraform",
+                "PySpark",
+                "Spark",
+                "Airflow"
+            ],
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Kubernetes",
+                "Docker",
+                "AWS",
+                "Azure",
+                "GCP",
+                "Terraform",
+                "PySpark",
+                "Spark",
+                "Airflow"
+            ],
+            "match_percentage": 0.0
+        }
+    ]
+}
