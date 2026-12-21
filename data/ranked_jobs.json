@@ -1,54 +1,9 @@
 {
-    "total_jobs": 13,
+    "total_jobs": 11,
     "eligible": 0,
-    "manual_review": 1,
-    "excluded": 12,
+    "manual_review": 0,
+    "excluded": 11,
     "jobs": [
-        {
-            "company": "parspec",
-            "title": "Software Engineer - 1 (Backend)",
-            "location": "Hybrid - Bangalore, India",
-            "url": "https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b",
-            "location_status": "matched",
-            "experience_requirement": {
-                "minimum_years": 1,
-                "requirement": "1+ years",
-                "status": "found"
-            },
-            "experience_status": "potential_experience_gap",
-            "seniority": {
-                "is_senior": false,
-                "reason": "No clear senior-level designation detected."
-            },
-            "salary_status": "requires_manual_review",
-            "salary_details": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}",
-            "matched_skills": [
-                "REST APIs",
-                "MySQL"
-            ],
-            "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
-            "missing_skills": [
-                "Go",
-                "Docker",
-                "AWS",
-                "GCP",
-                "LLMs",
-                "CI/CD"
-            ],
-            "skills_match_percentage": 22.22,
-            "review_priority": "medium",
-            "decision": "manual_review",
-            "reasons": [
-                "Experience requirement needs manual verification.",
-                "Salary needs manual verification.",
-                "Matching skills: REST APIs, MySQL.",
-                "Missing skills: Go, Docker, AWS, GCP, LLMs, CI/CD.",
-                "Skills currently being learned: Python."
-            ]
-        },
         {
             "company": "sarvam",
             "title": "Software Development Engineer 3, Samvaad",
@@ -100,25 +55,25 @@
             ]
         },
         {
-            "company": "parspec",
-            "title": "Software Engineer - 2 (Backend)",
-            "location": "Hybrid - Bangalore, India",
-            "url": "https://jobs.ashbyhq.com/parspec/55ae4708-5bca-4b9f-b3d4-c9f75ca288d5",
+            "company": "meesho",
+            "title": "Software Development Engineer III Data",
+            "location": "Bangalore, Karnataka",
+            "url": "https://jobs.lever.co/meesho/7bb1de7e-8756-412b-8c71-0ba40863edc8",
             "location_status": "matched",
             "experience_requirement": {
-                "minimum_years": 3,
-                "requirement": "3+ years",
+                "minimum_years": 5,
+                "requirement": "5-8 years",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
             "seniority": {
-                "is_senior": false,
-                "reason": "No clear senior-level designation detected."
+                "is_senior": true,
+                "reason": "Senior-level title detected: Software Development Engineer III Data"
             },
-            "salary_status": "requires_manual_review",
-            "salary_details": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}",
+            "salary_status": "not_disclosed",
+            "salary_details": null,
             "matched_skills": [
-                "REST APIs",
+                "Java",
                 "MySQL"
             ],
             "limited_exposure": [],
@@ -126,21 +81,22 @@
                 "Python"
             ],
             "missing_skills": [
-                "Go",
+                "Redis",
+                "Kubernetes",
                 "Docker",
-                "AWS",
-                "GCP",
-                "LLMs",
-                "CI/CD"
+                "Kafka",
+                "Terraform",
+                "Spark",
+                "Airflow"
             ],
-            "skills_match_percentage": 22.22,
+            "skills_match_percentage": 20.0,
             "review_priority": "not_applicable",
             "decision": "exclude",
             "reasons": [
                 "Experience requirement exceeds the fresher profile.",
-                "Salary needs manual verification.",
-                "Matching skills: REST APIs, MySQL.",
-                "Missing skills: Go, Docker, AWS, GCP, LLMs, CI/CD.",
+                "Salary is undisclosed. Minimum salary cannot be verified.",
+                "Matching skills: Java, MySQL.",
+                "Missing skills: Redis, Kubernetes, Docker, Kafka, Terraform, Spark, Airflow.",
                 "Skills currently being learned: Python."
             ]
         },
@@ -187,44 +143,14 @@
         },
         {
             "company": "meesho",
-            "title": "Software Development Engineer III Data",
-            "location": "Bangalore, Karnataka",
-            "url": "https://jobs.lever.co/meesho/7bb1de7e-8756-412b-8c71-0ba40863edc8",
-            "location_status": "matched",
-            "experience_requirement": {
-                "minimum_years": null,
-                "requirement": "Not clearly specified",
-                "status": "not_specified"
-            },
-            "experience_status": "likely_exceeds_fresher_profile",
-            "seniority": {
-                "is_senior": true,
-                "reason": "Senior-level title detected: Software Development Engineer III Data"
-            },
-            "salary_status": "not_disclosed",
-            "salary_details": null,
-            "matched_skills": [],
-            "limited_exposure": [],
-            "currently_learning": [],
-            "missing_skills": [],
-            "skills_match_percentage": null,
-            "review_priority": "not_applicable",
-            "decision": "exclude",
-            "reasons": [
-                "Experience requirement exceeds the fresher profile.",
-                "Salary is undisclosed. Minimum salary cannot be verified."
-            ]
-        },
-        {
-            "company": "meesho",
             "title": "Software Development Engineer III DevOps",
             "location": "Bangalore, Karnataka",
             "url": "https://jobs.lever.co/meesho/60e0d986-abe8-42ee-b172-0d9aecb307b7",
             "location_status": "matched",
             "experience_requirement": {
-                "minimum_years": null,
-                "requirement": "Not clearly specified",
-                "status": "not_specified"
+                "minimum_years": 4,
+                "requirement": "4-7 years",
+                "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
             "seniority": {
@@ -235,14 +161,22 @@
             "salary_details": null,
             "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [],
-            "missing_skills": [],
-            "skills_match_percentage": null,
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Kubernetes",
+                "Docker",
+                "Terraform"
+            ],
+            "skills_match_percentage": 0.0,
             "review_priority": "not_applicable",
             "decision": "exclude",
             "reasons": [
                 "Experience requirement exceeds the fresher profile.",
-                "Salary is undisclosed. Minimum salary cannot be verified."
+                "Salary is undisclosed. Minimum salary cannot be verified.",
+                "Missing skills: Kubernetes, Docker, Terraform.",
+                "Skills currently being learned: Python."
             ]
         },
         {

@@ -1,4 +1,5 @@
-
+import html
+import re
 import json
 from datetime import datetime, timezone
 from pathlib import Path
@@ -13,6 +14,37 @@ from config import (
     PREFERRED_LOCATIONS
 )
 
+
+def clean_html(raw_html):
+    """Convert HTML job-description content into readable plain text."""
+
+    if not raw_html:
+        return ""
+
+    text = re.sub(
+        r"(?i)<br\s*/?>",
+        "\n",
+        raw_html
+    )
+
+    text = re.sub(
+        r"(?i)</(?:p|div|li|h[1-6]|ul|ol)>",
+        "\n",
+        text
+    )
+
+    text = re.sub(r"<[^>]+>", " ", text)
+
+    text = html.unescape(text)
+
+    lines = [
+        re.sub(r"\s+", " ", line).strip()
+        for line in text.splitlines()
+    ]
+
+    return "\n".join(
+        line for line in lines if line
+    )
 
 class JobDiscovery:
 
@@ -68,13 +100,70 @@ class JobDiscovery:
             params={"mode": "json"},
             timeout=20
         )
+
         response.raise_for_status()
 
         jobs = response.json()
         results = []
 
         for job in jobs:
+
             categories = job.get("categories", {})
+
+            description_parts = []
+            seen_parts = set()
+
+            # Collect available plain-text description fields.
+            description_fields = [
+                job.get("descriptionPlain", ""),
+                job.get("descriptionBodyPlain", ""),
+                job.get("openingPlain", "")
+            ]
+
+            for part in description_fields:
+
+                cleaned = clean_html(part)
+
+                if cleaned and cleaned not in seen_parts:
+                    description_parts.append(cleaned)
+                    seen_parts.add(cleaned)
+
+            # Include structured sections:
+            # responsibilities, qualifications, requirements, etc.
+            for section in job.get("lists", []):
+
+                section_title = clean_html(
+                    section.get("text", "")
+                )
+
+                section_content = clean_html(
+                    section.get("content", "")
+                )
+
+                if section_content:
+
+                    section_text = (
+                        f"\n{section_title}\n"
+                        f"{section_content}"
+                    )
+
+                    if section_text not in seen_parts:
+                        description_parts.append(section_text)
+                        seen_parts.add(section_text)
+
+            # Fallback to HTML description if plain text is unavailable.
+            if not description_parts:
+
+                fallback = clean_html(
+                    job.get("description", "")
+                )
+
+                if fallback:
+                    description_parts.append(fallback)
+
+            full_description = "\n\n".join(
+                description_parts
+            )
 
             results.append({
                 "source": "Lever",
@@ -82,13 +171,16 @@ class JobDiscovery:
                 "company": site,
                 "title": job.get("text", ""),
                 "location": categories.get("location", ""),
-                "description": job.get("descriptionPlain", ""),
+                "workplace_type": job.get("workplaceType", ""),
+                "description": full_description,
                 "url": job.get("hostedUrl", ""),
+                "apply_url": job.get("applyUrl", ""),
                 "salary": job.get("salaryRange"),
                 "posted_at": job.get("createdAt")
             })
 
         return results
+
 
     # ==========================================
     # ASHBY

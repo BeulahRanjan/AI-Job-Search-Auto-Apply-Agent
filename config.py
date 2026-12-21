@@ -1,16 +1,45 @@
 
 # Job search configuration
 
+
 JOB_TITLES = [
+    # General software development
     "Software Developer",
     "Software Engineer",
+    "Software Development Engineer",
+    "Application Developer",
+    "Application Engineer",
+
+    # Backend development
     "Backend Developer",
+    "Backend Engineer",
+    "Back-end Developer",
+    "Back-end Engineer",
+
+    # Programming-specific roles
     "Java Developer",
     ".NET Developer",
+    "Dotnet Developer",
     "Node.js Developer",
+    "NodeJS Developer",
+
+    # Fresher and junior roles
     "Junior Developer",
-    "Graduate Engineer Trainee"
+    "Junior Software Engineer",
+    "Associate Software Engineer",
+    "Graduate Engineer Trainee",
+    "Graduate Software Engineer",
+    "Trainee Software Engineer",
+    "Entry Level Software Engineer",
+
+    # Internship roles
+    "Software Engineer Intern",
+    "Software Developer Intern",
+    "Backend Developer Intern",
+    "Backend Intern",
+    "SDE Intern"
 ]
+
 
 PREFERRED_LOCATIONS = [
     "Bhubaneswar",

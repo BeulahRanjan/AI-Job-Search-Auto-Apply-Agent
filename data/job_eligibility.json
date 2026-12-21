@@ -1,8 +1,8 @@
 {
-    "total_jobs_evaluated": 13,
+    "total_jobs_evaluated": 11,
     "eligible": 0,
-    "manual_review": 1,
-    "excluded": 12,
+    "manual_review": 0,
+    "excluded": 11,
     "jobs": [
         {
             "company": "meesho",
@@ -10,9 +10,9 @@
             "location": "Bangalore, Karnataka",
             "url": "https://jobs.lever.co/meesho/7bb1de7e-8756-412b-8c71-0ba40863edc8",
             "experience_requirement": {
-                "minimum_years": null,
-                "requirement": "Not clearly specified",
-                "status": "not_specified"
+                "minimum_years": 5,
+                "requirement": "5-8 years",
+                "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
             "salary": {
@@ -35,9 +35,9 @@
             "location": "Bangalore, Karnataka",
             "url": "https://jobs.lever.co/meesho/60e0d986-abe8-42ee-b172-0d9aecb307b7",
             "experience_requirement": {
-                "minimum_years": null,
-                "requirement": "Not clearly specified",
-                "status": "not_specified"
+                "minimum_years": 4,
+                "requirement": "4-7 years",
+                "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
             "salary": {
@@ -247,56 +247,6 @@
             "decision": "exclude",
             "reasons": [
                 "Requires at least 5 years of experience.",
-                "Salary information needs manual verification."
-            ],
-            "seniority": {
-                "is_senior": false,
-                "reason": "No clear senior-level designation detected."
-            }
-        },
-        {
-            "company": "parspec",
-            "title": "Software Engineer - 2 (Backend)",
-            "location": "Hybrid - Bangalore, India",
-            "url": "https://jobs.ashbyhq.com/parspec/55ae4708-5bca-4b9f-b3d4-c9f75ca288d5",
-            "experience_requirement": {
-                "minimum_years": 3,
-                "requirement": "3+ years",
-                "status": "found"
-            },
-            "experience_status": "likely_exceeds_fresher_profile",
-            "salary": {
-                "status": "requires_manual_review",
-                "raw_salary": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}"
-            },
-            "decision": "exclude",
-            "reasons": [
-                "Requires at least 3 years of experience.",
-                "Salary information needs manual verification."
-            ],
-            "seniority": {
-                "is_senior": false,
-                "reason": "No clear senior-level designation detected."
-            }
-        },
-        {
-            "company": "parspec",
-            "title": "Software Engineer - 1 (Backend)",
-            "location": "Hybrid - Bangalore, India",
-            "url": "https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b",
-            "experience_requirement": {
-                "minimum_years": 1,
-                "requirement": "1+ years",
-                "status": "found"
-            },
-            "experience_status": "potential_experience_gap",
-            "salary": {
-                "status": "requires_manual_review",
-                "raw_salary": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}"
-            },
-            "decision": "manual_review",
-            "reasons": [
-                "Requires at least 1 year(s) of experience. Review whether the employer accepts equivalent project or internship experience.",
                 "Salary information needs manual verification."
             ],
             "seniority": {

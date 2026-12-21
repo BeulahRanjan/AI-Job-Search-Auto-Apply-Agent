@@ -1,70 +1,119 @@
 {
     "name": "Beulah Ranjan",
     "email": "beulahranjan@gmail.com",
-    "phone": "",
+    "phone": "+91-8249030986",
     "education": [
         {
-            "year": 2021,
             "degree": "B.Tech CSE",
-            "institute": "XIM University",
-            "cgpa_or_percentage": "8.34/10"
+            "institute": "XIM University, Odisha",
+            "duration": "2021-2025",
+            "graduation_year": 2025,
+            "cgpa": "8.3410/10"
         },
         {
+            "degree": "ISC (XII)",
+            "institute": "Spicer Higher Secondary School, Pune",
             "year": 2021,
-            "degree": "ISC(XII)",
-            "institute": "Spicer Higher Secondary School, Pune",
-            "cgpa_or_percentage": "92.75%"
+            "percentage": "92.75%"
         },
         {
-            "year": 2019,
-            "degree": "ICSE(X)",
+            "degree": "ICSE (X)",
             "institute": "Spicer Higher Secondary School, Pune",
-            "cgpa_or_percentage": "86.4%"
+            "year": 2019,
+            "percentage": "86.4%"
         }
     ],
-    "skills": [
-        "Data Structures & Algorithms",
-        "Object-Oriented Programming",
-        "Database Management Systems",
-        "Operating Systems",
-        "Computer Networks",
-        "System Design",
-        "Authentication",
-        "Load Balancing",
-        "Debugging",
-        "Testing",
-        "Problem Solving",
-        "REST APIs",
-        "Socket.IO",
-        "NGINX",
-        "Git",
-        "GitHub",
-        "VS Code",
-        "Postman",
-        "BullMQ"
-    ],
-    "experience_level": "junior",
+    "skills": {
+        "programming_languages": [
+            "JavaScript",
+            "Java",
+            "SQL"
+        ],
+        "frameworks_and_libraries": [
+            "React.js",
+            "Node.js",
+            "Express.js",
+            "Socket.IO",
+            "BullMQ"
+        ],
+        "databases": [
+            "MySQL",
+            "MongoDB",
+            "Redis"
+        ],
+        "developer_tools": [
+            "Git",
+            "GitHub",
+            "VS Code",
+            "Postman",
+            "NGINX"
+        ],
+        "computer_science_concepts": [
+            "Data Structures and Algorithms",
+            "Object-Oriented Programming",
+            "DBMS",
+            "Operating Systems",
+            "Computer Networks",
+            "Software Engineering",
+            "System Design",
+            "Authentication",
+            "Load Balancing",
+            "REST APIs",
+            "Debugging",
+            "Testing",
+            "Problem Solving"
+        ]
+    },
+    "experience_level": "fresher",
     "work_experience": [
         {
             "role": "Full Stack Developer Intern",
             "company": "Startup",
+            "location": "Remote",
             "dates": "April 2024 - May 2024",
-            "brief": "Collaborated with team members to develop and maintain a full-stack social media application using React Native."
+            "description": "Worked on a full-stack social media application using React Native, including authentication, profile management, API integrations, reusable UI components, debugging and testing."
         }
     ],
     "projects": [
         {
             "name": "AI Job Search & Auto-Apply Agent",
-            "dates": "Nov 2026 - Present"
+            "dates": "November 2026 - Present",
+            "technologies": [
+                "Python",
+                "LangGraph",
+                "Ollama",
+                "Playwright",
+                "SQLite"
+            ]
         },
         {
             "name": "AI Research Assistant",
-            "dates": "Sept 2026 - Oct 2026"
+            "dates": "September 2026 - October 2026",
+            "technologies": [
+                "Python",
+                "FastAPI",
+                "Ollama",
+                "LangChain",
+                "LlamaIndex",
+                "Embeddings",
+                "Vector Search",
+                "SQLite",
+                "React.js"
+            ]
         }
     ],
+    "achievements": [
+        "Solved 580+ DSA problems on LeetCode",
+        "NPTEL Certification in Cloud Distributed Computing"
+    ],
     "preferred_roles": [
-        "Junior Full Stack Developer",
-        "Full Stack Developer",
-        "Junior Developer"
+        "Software Developer",
+        "Software Engineer",
+        "Backend Developer",
+        "Java Developer",
+        ".NET Developer",
+        "Node.js Developer",
+        "Associate Software Engineer",
+        "Graduate Engineer Trainee"
     ]
 }

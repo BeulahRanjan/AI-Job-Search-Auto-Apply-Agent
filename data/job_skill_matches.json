@@ -1,29 +1,64 @@
 {
-    "total_jobs_analyzed": 13,
+    "total_jobs_analyzed": 11,
     "jobs": [
         {
             "company": "meesho",
             "title": "Software Development Engineer III Data",
             "location": "Bangalore, Karnataka",
             "url": "https://jobs.lever.co/meesho/7bb1de7e-8756-412b-8c71-0ba40863edc8",
-            "required_skills_detected": [],
-            "matched_skills": [],
+            "required_skills_detected": [
+                "Java",
+                "Python",
+                "MySQL",
+                "Redis",
+                "Kubernetes",
+                "Docker",
+                "Kafka",
+                "Terraform",
+                "Spark",
+                "Airflow"
+            ],
+            "matched_skills": [
+                "Java",
+                "MySQL"
+            ],
             "limited_exposure": [],
-            "currently_learning": [],
-            "missing_skills": [],
-            "match_percentage": null
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Redis",
+                "Kubernetes",
+                "Docker",
+                "Kafka",
+                "Terraform",
+                "Spark",
+                "Airflow"
+            ],
+            "match_percentage": 20.0
         },
         {
             "company": "meesho",
             "title": "Software Development Engineer III DevOps",
             "location": "Bangalore, Karnataka",
             "url": "https://jobs.lever.co/meesho/60e0d986-abe8-42ee-b172-0d9aecb307b7",
-            "required_skills_detected": [],
+            "required_skills_detected": [
+                "Python",
+                "Kubernetes",
+                "Docker",
+                "Terraform"
+            ],
             "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [],
-            "missing_skills": [],
-            "match_percentage": null
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Kubernetes",
+                "Docker",
+                "Terraform"
+            ],
+            "match_percentage": 0.0
         },
         {
             "company": "sarvam",
@@ -236,74 +271,6 @@
             ],
             "missing_skills": [],
             "match_percentage": 0.0
-        },
-        {
-            "company": "parspec",
-            "title": "Software Engineer - 2 (Backend)",
-            "location": "Hybrid - Bangalore, India",
-            "url": "https://jobs.ashbyhq.com/parspec/55ae4708-5bca-4b9f-b3d4-c9f75ca288d5",
-            "required_skills_detected": [
-                "Python",
-                "REST APIs",
-                "MySQL",
-                "Go",
-                "Docker",
-                "AWS",
-                "GCP",
-                "LLMs",
-                "CI/CD"
-            ],
-            "matched_skills": [
-                "REST APIs",
-                "MySQL"
-            ],
-            "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
-            "missing_skills": [
-                "Go",
-                "Docker",
-                "AWS",
-                "GCP",
-                "LLMs",
-                "CI/CD"
-            ],
-            "match_percentage": 22.22
-        },
-        {
-            "company": "parspec",
-            "title": "Software Engineer - 1 (Backend)",
-            "location": "Hybrid - Bangalore, India",
-            "url": "https://jobs.ashbyhq.com/parspec/33854703-7d89-4bf1-9a08-9555f22cd21b",
-            "required_skills_detected": [
-                "Python",
-                "REST APIs",
-                "MySQL",
-                "Go",
-                "Docker",
-                "AWS",
-                "GCP",
-                "LLMs",
-                "CI/CD"
-            ],
-            "matched_skills": [
-                "REST APIs",
-                "MySQL"
-            ],
-            "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
-            "missing_skills": [
-                "Go",
-                "Docker",
-                "AWS",
-                "GCP",
-                "LLMs",
-                "CI/CD"
-            ],
-            "match_percentage": 22.22
         },
         {
             "company": "granica",
