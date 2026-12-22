@@ -1,6 +1,6 @@
 
 from pathlib import Path
-
+from services.application_tracker import ApplicationTracker
 from services.job_sources import JobDiscovery
 from services.job_eligibility import JobEligibility
 from services.skills_matcher import SkillsMatcher
@@ -17,7 +17,7 @@ def run_pipeline():
     # STEP 1: JOB DISCOVERY
     # --------------------------------------------------
 
-    print("\n[STEP 1/4] Discovering jobs...")
+    print("\n[STEP 1/5] Discovering jobs...")
 
     discovery = JobDiscovery()
 
@@ -42,7 +42,7 @@ def run_pipeline():
     # STEP 2: EXPERIENCE AND SALARY ELIGIBILITY
     # --------------------------------------------------
 
-    print("\n[STEP 2/4] Checking experience and salary eligibility...")
+    print("\n[STEP 2/5] Checking experience and salary eligibility...")
 
     eligibility = JobEligibility()
     eligibility.run()
@@ -51,7 +51,7 @@ def run_pipeline():
     # STEP 3: SKILLS MATCHING
     # --------------------------------------------------
 
-    print("\n[STEP 3/4] Matching jobs with your skills...")
+    print("\n[STEP 3/5] Matching jobs with your skills...")
 
     matcher = SkillsMatcher()
     matcher.run()
@@ -60,11 +60,15 @@ def run_pipeline():
     # STEP 4: JOB RANKING
     # --------------------------------------------------
 
-    print("\n[STEP 4/4] Ranking jobs...")
+    print("\n[STEP 4/5] Ranking jobs...")
 
     ranker = JobRanker()
     ranker.run()
 
+    print("\n[STEP 5/5] Updating application tracker...")
+    tracker = ApplicationTracker()
+    tracker.sync_ranked_jobs()
+    tracker.list_applications()
     # --------------------------------------------------
     # COMPLETION
     # --------------------------------------------------

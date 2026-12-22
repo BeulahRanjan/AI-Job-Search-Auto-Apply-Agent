@@ -68,6 +68,7 @@ SKILL_KEYWORDS = {
     "REST APIs": [r"\brest(?:ful)? apis?\b", r"\brestful\b"],
     "MongoDB": [r"\bmongodb\b"],
     "MySQL": [r"\bmysql\b"],
+    "SQL": [r"\bsql\b"],
     "PostgreSQL": [r"\bpostgres(?:ql)?\b"],
     "SQL Server": [r"\bsql server\b"],
     "Redis": [r"\bredis\b"],

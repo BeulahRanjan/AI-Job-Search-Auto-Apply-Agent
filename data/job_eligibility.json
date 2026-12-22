@@ -1,9 +1,409 @@
 {
-    "total_jobs_evaluated": 11,
+    "total_jobs_evaluated": 29,
     "eligible": 0,
-    "manual_review": 0,
-    "excluded": 11,
+    "manual_review": 1,
+    "excluded": 28,
     "jobs": [
+        {
+            "company": "commerceiq",
+            "title": "Software Development Engineer - III",
+            "location": "Bengaluru, Karnataka, India",
+            "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045822003",
+            "experience_requirement": {
+                "minimum_years": 8,
+                "requirement": "8+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Requires at least 8 years of experience.",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            }
+        },
+        {
+            "company": "commerceiq",
+            "title": "Software Development Engineer - III",
+            "location": "Bengaluru, Karnataka, India",
+            "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045817003",
+            "experience_requirement": {
+                "minimum_years": 8,
+                "requirement": "8+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Requires at least 8 years of experience.",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            }
+        },
+        {
+            "company": "gitlab",
+            "title": "Enterprise Applications Developer, Enterprise AI",
+            "location": "Bangalore, India",
+            "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
+            "experience_requirement": {
+                "minimum_years": null,
+                "requirement": "Not clearly specified",
+                "status": "not_specified"
+            },
+            "experience_status": "unclear",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "manual_review",
+            "reasons": [
+                "Experience requirement was not clearly identified.",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            }
+        },
+        {
+            "company": "gitlab",
+            "title": "Senior Software Engineer - AI Engineering: Agent Foundations",
+            "location": "Bangalore, India",
+            "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987961002",
+            "experience_requirement": {
+                "minimum_years": null,
+                "requirement": "Not clearly specified",
+                "status": "not_specified"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Senior-level title detected: Senior Software Engineer - AI Engineering: Agent Foundations",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Senior Software Engineer - AI Engineering: Agent Foundations"
+            }
+        },
+        {
+            "company": "gitlab",
+            "title": "Staff Software Engineer, AI Engineering: Agent Foundations",
+            "location": "Bangalore, India",
+            "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
+            "experience_requirement": {
+                "minimum_years": null,
+                "requirement": "Not clearly specified",
+                "status": "not_specified"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Senior-level title detected: Staff Software Engineer, AI Engineering: Agent Foundations",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Staff Software Engineer, AI Engineering: Agent Foundations"
+            }
+        },
+        {
+            "company": "gitlab",
+            "title": "Staff Software Engineer, Security Foundations",
+            "location": "Bangalore, India",
+            "url": "https://job-boards.greenhouse.io/gitlab/jobs/8632446002",
+            "experience_requirement": {
+                "minimum_years": null,
+                "requirement": "Not clearly specified",
+                "status": "not_specified"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Senior-level title detected: Staff Software Engineer, Security Foundations",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Staff Software Engineer, Security Foundations"
+            }
+        },
+        {
+            "company": "gitlab",
+            "title": "Staff Software Engineer, Security Platform: Authentication",
+            "location": "Bangalore, India",
+            "url": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002",
+            "experience_requirement": {
+                "minimum_years": null,
+                "requirement": "Not clearly specified",
+                "status": "not_specified"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Senior-level title detected: Staff Software Engineer, Security Platform: Authentication",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Staff Software Engineer, Security Platform: Authentication"
+            }
+        },
+        {
+            "company": "databricks",
+            "title": "Senior Staff Software Engineer - Backend",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002",
+            "experience_requirement": {
+                "minimum_years": 10,
+                "requirement": "10+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Senior-level title detected: Senior Staff Software Engineer - Backend",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Senior Staff Software Engineer - Backend"
+            }
+        },
+        {
+            "company": "databricks",
+            "title": "Senior Staff Software Engineer (Backend)",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002",
+            "experience_requirement": {
+                "minimum_years": 10,
+                "requirement": "10+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Senior-level title detected: Senior Staff Software Engineer (Backend)",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Senior Staff Software Engineer (Backend)"
+            }
+        },
+        {
+            "company": "databricks",
+            "title": "Senior Staff Software Engineer- Networking",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002",
+            "experience_requirement": {
+                "minimum_years": 10,
+                "requirement": "10+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Senior-level title detected: Senior Staff Software Engineer- Networking",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Senior Staff Software Engineer- Networking"
+            }
+        },
+        {
+            "company": "databricks",
+            "title": "Software Engineer (Infrastructure)",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
+            "experience_requirement": {
+                "minimum_years": 3,
+                "requirement": "3-5 years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Requires at least 3 years of experience.",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            }
+        },
+        {
+            "company": "databricks",
+            "title": "Sr Software Engineer - Agentic Applications (Full Stack)",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
+            "experience_requirement": {
+                "minimum_years": 5,
+                "requirement": "5+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Requires at least 5 years of experience.",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            }
+        },
+        {
+            "company": "databricks",
+            "title": "Sr.Staff Software Engineer- Network Platform",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002",
+            "experience_requirement": {
+                "minimum_years": 10,
+                "requirement": "10+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Senior-level title detected: Sr.Staff Software Engineer- Network Platform",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Sr.Staff Software Engineer- Network Platform"
+            }
+        },
+        {
+            "company": "databricks",
+            "title": "Staff Software Engineer- Databricks AI",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002",
+            "experience_requirement": {
+                "minimum_years": 10,
+                "requirement": "10+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Senior-level title detected: Staff Software Engineer- Databricks AI",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Staff Software Engineer- Databricks AI"
+            }
+        },
+        {
+            "company": "databricks",
+            "title": "Staff Software Engineer - Ingestion",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002",
+            "experience_requirement": {
+                "minimum_years": 8,
+                "requirement": "8+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Senior-level title detected: Staff Software Engineer - Ingestion",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Staff Software Engineer - Ingestion"
+            }
+        },
+        {
+            "company": "databricks",
+            "title": "Staff Software Engineer- Networking",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7648669002",
+            "experience_requirement": {
+                "minimum_years": 8,
+                "requirement": "8+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "not_disclosed",
+                "raw_salary": null
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Senior-level title detected: Staff Software Engineer- Networking",
+                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+            ],
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Staff Software Engineer- Networking"
+            }
+        },
         {
             "company": "meesho",
             "title": "Software Development Engineer III Data",
@@ -52,6 +452,31 @@
             "seniority": {
                 "is_senior": true,
                 "reason": "Senior-level title detected: Software Development Engineer III DevOps"
+            }
+        },
+        {
+            "company": "100ms",
+            "title": "Software Engineer Architect – AI Agents (Healthcare)",
+            "location": "Bengaluru",
+            "url": "https://jobs.lever.co/100ms/2548ba0b-7690-4c7d-aad7-86bd1501fefd",
+            "experience_requirement": {
+                "minimum_years": 10,
+                "requirement": "10+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "requires_manual_review",
+                "raw_salary": "{\"min\": 5000000, \"max\": 15000000, \"currency\": \"INR\", \"interval\": \"per-year-salary\"}"
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Requires at least 10 years of experience.",
+                "Salary information needs manual verification."
+            ],
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
             }
         },
         {
@@ -277,6 +702,31 @@
             "seniority": {
                 "is_senior": false,
                 "reason": "No clear senior-level designation detected."
+            }
+        },
+        {
+            "company": "atlan",
+            "title": "Staff Software Engineer - Infrastructure",
+            "location": "India",
+            "url": "https://jobs.ashbyhq.com/atlan/20fe5046-b287-40f6-990f-842ad75526e5",
+            "experience_requirement": {
+                "minimum_years": null,
+                "requirement": "Not clearly specified",
+                "status": "not_specified"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "salary": {
+                "status": "requires_manual_review",
+                "raw_salary": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}"
+            },
+            "decision": "exclude",
+            "reasons": [
+                "Senior-level title detected: Staff Software Engineer - Infrastructure",
+                "Salary information needs manual verification."
+            ],
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Staff Software Engineer - Infrastructure"
             }
         }
     ]

@@ -1,9 +1,194 @@
 {
-    "total_jobs": 11,
+    "total_jobs": 29,
     "eligible": 0,
-    "manual_review": 0,
-    "excluded": 11,
+    "manual_review": 1,
+    "excluded": 28,
     "jobs": [
+        {
+            "company": "gitlab",
+            "title": "Enterprise Applications Developer, Enterprise AI",
+            "location": "Bangalore, India",
+            "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": null,
+                "requirement": "Not clearly specified",
+                "status": "not_specified"
+            },
+            "experience_status": "unclear",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [
+                "REST APIs"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [
+                "CI/CD"
+            ],
+            "skills_match_percentage": 50.0,
+            "review_priority": "high",
+            "decision": "manual_review",
+            "reasons": [
+                "Experience requirement could not be verified.",
+                "Salary is undisclosed. Minimum salary cannot be verified.",
+                "Matching skills: REST APIs.",
+                "Missing skills: CI/CD."
+            ]
+        },
+        {
+            "company": "databricks",
+            "title": "Sr.Staff Software Engineer- Network Platform",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 10,
+                "requirement": "10+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Sr.Staff Software Engineer- Network Platform"
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [
+                "Java"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [],
+            "skills_match_percentage": 100.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified.",
+                "Matching skills: Java."
+            ]
+        },
+        {
+            "company": "databricks",
+            "title": "Senior Staff Software Engineer- Networking",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 10,
+                "requirement": "10+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Senior Staff Software Engineer- Networking"
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [
+                "Java"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [
+                "Kubernetes"
+            ],
+            "skills_match_percentage": 50.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified.",
+                "Matching skills: Java.",
+                "Missing skills: Kubernetes."
+            ]
+        },
+        {
+            "company": "databricks",
+            "title": "Staff Software Engineer- Networking",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7648669002",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 8,
+                "requirement": "8+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Staff Software Engineer- Networking"
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [
+                "Java"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [],
+            "skills_match_percentage": 50.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified.",
+                "Matching skills: Java.",
+                "Skills currently being learned: Python."
+            ]
+        },
+        {
+            "company": "databricks",
+            "title": "Sr Software Engineer - Agentic Applications (Full Stack)",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 5,
+                "requirement": "5+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [
+                "JavaScript",
+                "React.js",
+                "Node.js"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python",
+                "LangGraph"
+            ],
+            "missing_skills": [
+                "LLMs",
+                "LangChain",
+                "CI/CD"
+            ],
+            "skills_match_percentage": 37.5,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified.",
+                "Matching skills: JavaScript, React.js, Node.js.",
+                "Missing skills: LLMs, LangChain, CI/CD.",
+                "Skills currently being learned: Python, LangGraph."
+            ]
+        },
         {
             "company": "sarvam",
             "title": "Software Development Engineer 3, Samvaad",
@@ -52,6 +237,132 @@
                 "Matching skills: JavaScript, React.js, REST APIs, MySQL.",
                 "Missing skills: TypeScript, PostgreSQL, Kubernetes, Docker, AWS, Azure, GCP, Kafka, CI/CD.",
                 "Skills currently being learned: Python."
+            ]
+        },
+        {
+            "company": "100ms",
+            "title": "Software Engineer Architect – AI Agents (Healthcare)",
+            "location": "Bengaluru",
+            "url": "https://jobs.lever.co/100ms/2548ba0b-7690-4c7d-aad7-86bd1501fefd",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 10,
+                "requirement": "10+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "requires_manual_review",
+            "salary_details": "{\"min\": 5000000, \"max\": 15000000, \"currency\": \"INR\", \"interval\": \"per-year-salary\"}",
+            "matched_skills": [
+                "React.js",
+                "REST APIs"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Kubernetes",
+                "AWS",
+                "Azure",
+                "GCP",
+                "LLMs"
+            ],
+            "skills_match_percentage": 25.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary needs manual verification.",
+                "Matching skills: React.js, REST APIs.",
+                "Missing skills: Kubernetes, AWS, Azure, GCP, LLMs.",
+                "Skills currently being learned: Python."
+            ]
+        },
+        {
+            "company": "gitlab",
+            "title": "Senior Software Engineer - AI Engineering: Agent Foundations",
+            "location": "Bangalore, India",
+            "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987961002",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": null,
+                "requirement": "Not clearly specified",
+                "status": "not_specified"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Senior Software Engineer - AI Engineering: Agent Foundations"
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [
+                "JavaScript"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python",
+                "LangGraph"
+            ],
+            "missing_skills": [
+                "LLMs",
+                "LangChain"
+            ],
+            "skills_match_percentage": 20.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified.",
+                "Matching skills: JavaScript.",
+                "Missing skills: LLMs, LangChain.",
+                "Skills currently being learned: Python, LangGraph."
+            ]
+        },
+        {
+            "company": "gitlab",
+            "title": "Staff Software Engineer, AI Engineering: Agent Foundations",
+            "location": "Bangalore, India",
+            "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": null,
+                "requirement": "Not clearly specified",
+                "status": "not_specified"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Staff Software Engineer, AI Engineering: Agent Foundations"
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [
+                "JavaScript"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python",
+                "LangGraph"
+            ],
+            "missing_skills": [
+                "LLMs",
+                "LangChain"
+            ],
+            "skills_match_percentage": 20.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified.",
+                "Matching skills: JavaScript.",
+                "Missing skills: LLMs, LangChain.",
+                "Skills currently being learned: Python, LangGraph."
             ]
         },
         {
@@ -139,6 +450,312 @@
                 "Matching skills: Java.",
                 "Missing skills: TypeScript, LLMs.",
                 "Skills currently being learned: Python, RAG."
+            ]
+        },
+        {
+            "company": "databricks",
+            "title": "Staff Software Engineer- Databricks AI",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 10,
+                "requirement": "10+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Staff Software Engineer- Databricks AI"
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [
+                "Java"
+            ],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [
+                "Kubernetes",
+                "Docker",
+                "AWS",
+                "Azure",
+                "GCP",
+                "LLMs"
+            ],
+            "skills_match_percentage": 14.29,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified.",
+                "Matching skills: Java.",
+                "Missing skills: Kubernetes, Docker, AWS, Azure, GCP, LLMs."
+            ]
+        },
+        {
+            "company": "commerceiq",
+            "title": "Software Development Engineer - III",
+            "location": "Bengaluru, Karnataka, India",
+            "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045822003",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 8,
+                "requirement": "8+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [
+                "Kubernetes",
+                "AWS",
+                "Spark"
+            ],
+            "skills_match_percentage": 0.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified.",
+                "Missing skills: Kubernetes, AWS, Spark."
+            ]
+        },
+        {
+            "company": "commerceiq",
+            "title": "Software Development Engineer - III",
+            "location": "Bengaluru, Karnataka, India",
+            "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045817003",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 8,
+                "requirement": "8+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [
+                "Kubernetes",
+                "AWS",
+                "Spark"
+            ],
+            "skills_match_percentage": 0.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified.",
+                "Missing skills: Kubernetes, AWS, Spark."
+            ]
+        },
+        {
+            "company": "gitlab",
+            "title": "Staff Software Engineer, Security Foundations",
+            "location": "Bangalore, India",
+            "url": "https://job-boards.greenhouse.io/gitlab/jobs/8632446002",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": null,
+                "requirement": "Not clearly specified",
+                "status": "not_specified"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Staff Software Engineer, Security Foundations"
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [
+                "PostgreSQL"
+            ],
+            "skills_match_percentage": 0.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified.",
+                "Missing skills: PostgreSQL."
+            ]
+        },
+        {
+            "company": "gitlab",
+            "title": "Staff Software Engineer, Security Platform: Authentication",
+            "location": "Bangalore, India",
+            "url": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": null,
+                "requirement": "Not clearly specified",
+                "status": "not_specified"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Staff Software Engineer, Security Platform: Authentication"
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [],
+            "skills_match_percentage": null,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified."
+            ]
+        },
+        {
+            "company": "databricks",
+            "title": "Senior Staff Software Engineer - Backend",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 10,
+                "requirement": "10+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Senior Staff Software Engineer - Backend"
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [],
+            "skills_match_percentage": null,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified."
+            ]
+        },
+        {
+            "company": "databricks",
+            "title": "Senior Staff Software Engineer (Backend)",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 10,
+                "requirement": "10+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Senior Staff Software Engineer (Backend)"
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [],
+            "skills_match_percentage": null,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified."
+            ]
+        },
+        {
+            "company": "databricks",
+            "title": "Software Engineer (Infrastructure)",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 3,
+                "requirement": "3-5 years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [
+                "Python"
+            ],
+            "missing_skills": [
+                "Kubernetes",
+                "Docker",
+                "AWS",
+                "Azure",
+                "GCP",
+                "Terraform",
+                "CI/CD"
+            ],
+            "skills_match_percentage": 0.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified.",
+                "Missing skills: Kubernetes, Docker, AWS, Azure, GCP, Terraform, CI/CD.",
+                "Skills currently being learned: Python."
+            ]
+        },
+        {
+            "company": "databricks",
+            "title": "Staff Software Engineer - Ingestion",
+            "location": "Bengaluru, India",
+            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002",
+            "location_status": "matched",
+            "experience_requirement": {
+                "minimum_years": 8,
+                "requirement": "8+ years",
+                "status": "found"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Staff Software Engineer - Ingestion"
+            },
+            "salary_status": "not_disclosed",
+            "salary_details": null,
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [],
+            "skills_match_percentage": null,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "Experience requirement exceeds the fresher profile.",
+                "Salary is undisclosed. Minimum salary cannot be verified."
             ]
         },
         {
@@ -447,6 +1064,42 @@
                 "Salary needs manual verification.",
                 "Missing skills: Kubernetes, Docker, AWS, Azure, GCP, Terraform, PySpark, Spark, Airflow.",
                 "Skills currently being learned: Python."
+            ]
+        },
+        {
+            "company": "atlan",
+            "title": "Staff Software Engineer - Infrastructure",
+            "location": "India",
+            "url": "https://jobs.ashbyhq.com/atlan/20fe5046-b287-40f6-990f-842ad75526e5",
+            "location_status": "not_matched",
+            "experience_requirement": {
+                "minimum_years": null,
+                "requirement": "Not clearly specified",
+                "status": "not_specified"
+            },
+            "experience_status": "likely_exceeds_fresher_profile",
+            "seniority": {
+                "is_senior": true,
+                "reason": "Senior-level title detected: Staff Software Engineer - Infrastructure"
+            },
+            "salary_status": "requires_manual_review",
+            "salary_details": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}",
+            "matched_skills": [],
+            "limited_exposure": [],
+            "currently_learning": [],
+            "missing_skills": [
+                "Kubernetes",
+                "AWS",
+                "CI/CD"
+            ],
+            "skills_match_percentage": 0.0,
+            "review_priority": "not_applicable",
+            "decision": "exclude",
+            "reasons": [
+                "No preferred location found.",
+                "Experience requirement exceeds the fresher profile.",
+                "Salary needs manual verification.",
+                "Missing skills: Kubernetes, AWS, CI/CD."
             ]
         }
     ]

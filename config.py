@@ -66,18 +66,17 @@ EXPERIENCE_LEVELS = [
 
 GREENHOUSE_BOARDS = [
     "groww",
-    "phonepe",
-    "zerodha",
-    "razorpay",
-    "cred",
     "slice",
+    "cloudsek",
+    "commerceiq",
+    "gitlab",
+    "databricks",
 ]
 
 LEVER_SITES = [
     "meesho",
-    "swiggy",
-    "urbancompany",
-    "browserstack",
+    "cred",
+    "100ms",
 ]
 
 ASHBY_BOARDS = [
@@ -86,5 +85,7 @@ ASHBY_BOARDS = [
     "outmarket",
     "granica",
     "notion",
-    "openai"
+    "openai",
+    "atlan",
+    "clickhouse",
 ]
