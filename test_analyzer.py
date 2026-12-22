@@ -1,37 +1,47 @@
-
-import ollama
 import json
 
+from pathlib import Path
 from services.resume_parser import ResumeParser
 from services.resume_analyzer import ResumeAnalyzer
 
-# Step 1: Extract resume text
-parser = ResumeParser("data/resume.pdf")
 
-resume = parser.parse()
+RESUME_PATH = Path("data/resume.pdf")
+PROFILE_PATH = Path("data/resume_profile.json")
 
-# Step 2: Analyze resume using Ollama
-analyzer = ResumeAnalyzer()
 
-profile = analyzer.analyze(resume["text"])
+def main():
 
-# Step 3: Display structured information
-print("\n========== AI RESUME ANALYSIS ==========\n")
+    print("Extracting resume text...")
 
-print(json.dumps(profile, indent=4))
+    parser = ResumeParser(RESUME_PATH)
+    resume = parser.parse()
 
-# Step 4: Save profile
-with open(
-    "data/resume_profile.json",
-    "w",
-    encoding="utf-8"
-) as file:
+    print("Extracted characters:", resume["character_count"])
 
-    json.dump(
-        profile,
-        file,
-        indent=4,
-        ensure_ascii=False
-    )
+    print("\nAnalyzing resume using Ollama...")
 
-print("\nResume profile saved successfully!")
+    analyzer = ResumeAnalyzer()
+    profile = analyzer.analyze(resume["text"])
+
+    print("\n========== AI RESUME ANALYSIS ==========\n")
+    print(json.dumps(profile, indent=4, ensure_ascii=False))
+
+    # Do not overwrite the profile unless validation succeeds.
+    if not profile.get("name") or not profile.get("education"):
+        raise ValueError("Profile validation failed. File not saved.")
+
+    PROFILE_PATH.parent.mkdir(parents=True, exist_ok=True)
+
+    with open(PROFILE_PATH, "w", encoding="utf-8") as file:
+        json.dump(
+            profile,
+            file,
+            indent=4,
+            ensure_ascii=False
+        )
+
+    print("\nResume profile saved successfully!")
+
+
+if __name__ == "__main__":
+    main()

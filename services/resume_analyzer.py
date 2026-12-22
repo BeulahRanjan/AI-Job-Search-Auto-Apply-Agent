@@ -1,47 +1,124 @@
 import json
-
-from pathlib import Path
-from services.resume_parser import ResumeParser
-from services.resume_analyzer import ResumeAnalyzer
+import ollama
 
 
-RESUME_PATH = Path("data/resume.pdf")
-PROFILE_PATH = Path("data/resume_profile.json")
+class ResumeAnalyzer:
 
+    def __init__(self, model="llama3.2:1b"):
+        self.model = model
 
-def main():
+    def analyze(self, resume_text):
 
-    print("Extracting resume text...")
+        if not resume_text or not resume_text.strip():
+            raise ValueError("Resume text is empty.")
 
-    parser = ResumeParser(RESUME_PATH)
-    resume = parser.parse()
+        prompt = f"""
+Extract information from this resume.
 
-    print("Extracted characters:", resume["character_count"])
+Return valid JSON only, using this exact structure:
 
-    print("\nAnalyzing resume using Ollama...")
+{{
+    "name": "",
+    "email": "",
+    "phone": "",
+    "education": [],
+    "skills": {{
+        "programming_languages": [],
+        "frameworks_and_libraries": [],
+        "databases": [],
+        "developer_tools": [],
+        "computer_science_concepts": []
+    }},
+    "experience_level": "fresher",
+    "work_experience": [],
+    "projects": [],
+    "achievements": [],
+    "preferred_roles": []
+}}
 
-    analyzer = ResumeAnalyzer()
-    profile = analyzer.analyze(resume["text"])
+EXTRACTION RULES:
 
-    print("\n========== AI RESUME ANALYSIS ==========\n")
-    print(json.dumps(profile, indent=4, ensure_ascii=False))
+EDUCATION:
+Extract each qualification as a separate object.
+Use keys: degree, institute, duration, graduation_year,
+cgpa, percentage.
+Do not mix school percentages with university CGPA.
 
-    # Do not overwrite the profile unless validation succeeds.
-    if not profile.get("name") or not profile.get("education"):
-        raise ValueError("Profile validation failed. File not saved.")
+SKILLS:
+Use only the Technical Skills section.
+Do not add programming languages found only in project descriptions.
+MongoDB belongs under databases and frameworks_and_libraries.
+SQL belongs under programming_languages.
+Do not invent skills.
 
-    PROFILE_PATH.parent.mkdir(parents=True, exist_ok=True)
+WORK EXPERIENCE:
+Extract each internship as an object with:
+role, company, location, dates, description.
+Company and location are separate fields.
+"Startup" is the company; "Remote" is the location.
 
-    with open(PROFILE_PATH, "w", encoding="utf-8") as file:
-        json.dump(
-            profile,
-            file,
-            indent=4,
-            ensure_ascii=False
+PROJECTS:
+Extract every project as an object with:
+name, dates, technologies, description.
+Use the technologies listed under each project.
+Do not omit projects.
+
+EXPERIENCE:
+Use "fresher" when there is no full-time professional employment.
+An internship does not make someone an experienced full-time employee.
+
+ACHIEVEMENTS:
+Extract the achievements explicitly mentioned.
+
+PREFERRED ROLES:
+Return an empty array if the resume does not state them.
+
+GENERAL:
+Never invent information.
+Use empty strings or arrays when information is unavailable.
+Preserve exact dates, institution names and scores.
+
+RESUME:
+
+{resume_text}
+"""
+
+        response = ollama.chat(
+            model=self.model,
+            messages=[
+                {"role": "user", "content": prompt}
+            ],
+            format="json",
+            options={
+                "temperature": 0,
+                "num_predict": 1800,
+                "num_ctx": 8192
+            }
         )
 
-    print("\nResume profile saved successfully!")
+        try:
+            profile = json.loads(
+                response["message"]["content"]
+            )
+        except json.JSONDecodeError as error:
+            raise ValueError(
+                "Ollama returned invalid JSON."
+            ) from error
 
+        # Basic validation
+        if not isinstance(profile, dict):
+            raise ValueError("Invalid resume profile.")
 
-if __name__ == "__main__":
-    main()
+        if not profile.get("name"):
+            raise ValueError("Resume name is missing.")
+
+        if not profile.get("education"):
+            raise ValueError("Education extraction failed.")
+
+        if not profile.get("skills"):
+            raise ValueError("Skills extraction failed.")
+
+        if not profile.get("projects"):
+            raise ValueError("Project extraction failed.")
+
+        return profile
