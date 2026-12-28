@@ -1,45 +1,35 @@
 {
-    "total_jobs_analyzed": 29,
+    "total_jobs_analyzed": 28,
     "jobs": [
         {
             "company": "commerceiq",
             "title": "Software Development Engineer - III",
             "location": "Bengaluru, Karnataka, India",
             "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045822003",
-            "required_skills_detected": [
-                "Kubernetes",
-                "AWS",
-                "Spark"
-            ],
+            "required_skills_detected": [],
             "matched_skills": [],
             "limited_exposure": [],
             "currently_learning": [],
-            "missing_skills": [
-                "Kubernetes",
-                "AWS",
-                "Spark"
-            ],
-            "match_percentage": 0.0
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "commerceiq",
             "title": "Software Development Engineer - III",
             "location": "Bengaluru, Karnataka, India",
             "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045817003",
-            "required_skills_detected": [
-                "Kubernetes",
-                "AWS",
-                "Spark"
-            ],
+            "required_skills_detected": [],
             "matched_skills": [],
             "limited_exposure": [],
             "currently_learning": [],
-            "missing_skills": [
-                "Kubernetes",
-                "AWS",
-                "Spark"
-            ],
-            "match_percentage": 0.0
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "gitlab",
@@ -48,87 +38,68 @@
             "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
             "required_skills_detected": [
                 "REST APIs",
-                "SQL",
-                "CI/CD"
+                "SQL"
             ],
             "matched_skills": [
-                "REST APIs"
+                "REST APIs",
+                "SQL"
             ],
             "limited_exposure": [],
             "currently_learning": [],
-            "missing_skills": [
-                "SQL",
+            "missing_skills": [],
+            "preferred_skills_detected": [
                 "CI/CD"
             ],
-            "match_percentage": 33.33
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [
+                "CI/CD"
+            ],
+            "match_percentage": 100.0
         },
         {
             "company": "gitlab",
             "title": "Senior Software Engineer - AI Engineering: Agent Foundations",
             "location": "Bangalore, India",
             "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987961002",
-            "required_skills_detected": [
-                "JavaScript",
-                "Python",
-                "LLMs",
-                "LangChain",
-                "LangGraph"
-            ],
-            "matched_skills": [
-                "JavaScript"
-            ],
+            "required_skills_detected": [],
+            "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python",
-                "LangGraph"
-            ],
-            "missing_skills": [
-                "LLMs",
-                "LangChain"
-            ],
-            "match_percentage": 20.0
+            "currently_learning": [],
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "gitlab",
             "title": "Staff Software Engineer, AI Engineering: Agent Foundations",
             "location": "Bangalore, India",
             "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
-            "required_skills_detected": [
-                "JavaScript",
-                "Python",
-                "LLMs",
-                "LangChain",
-                "LangGraph"
-            ],
-            "matched_skills": [
-                "JavaScript"
-            ],
+            "required_skills_detected": [],
+            "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python",
-                "LangGraph"
-            ],
-            "missing_skills": [
-                "LLMs",
-                "LangChain"
-            ],
-            "match_percentage": 20.0
+            "currently_learning": [],
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "gitlab",
             "title": "Staff Software Engineer, Security Foundations",
             "location": "Bangalore, India",
             "url": "https://job-boards.greenhouse.io/gitlab/jobs/8632446002",
-            "required_skills_detected": [
-                "PostgreSQL"
-            ],
+            "required_skills_detected": [],
             "matched_skills": [],
             "limited_exposure": [],
             "currently_learning": [],
-            "missing_skills": [
-                "PostgreSQL"
-            ],
-            "match_percentage": 0.0
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "gitlab",
@@ -140,6 +111,9 @@
             "limited_exposure": [],
             "currently_learning": [],
             "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
             "match_percentage": null
         },
         {
@@ -152,6 +126,9 @@
             "limited_exposure": [],
             "currently_learning": [],
             "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
             "match_percentage": null
         },
         {
@@ -164,6 +141,9 @@
             "limited_exposure": [],
             "currently_learning": [],
             "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
             "match_percentage": null
         },
         {
@@ -171,443 +151,225 @@
             "title": "Senior Staff Software Engineer- Networking",
             "location": "Bengaluru, India",
             "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002",
-            "required_skills_detected": [
-                "Java",
-                "Kubernetes"
-            ],
-            "matched_skills": [
-                "Java"
-            ],
-            "limited_exposure": [],
-            "currently_learning": [],
-            "missing_skills": [
-                "Kubernetes"
-            ],
-            "match_percentage": 50.0
-        },
-        {
-            "company": "databricks",
-            "title": "Software Engineer (Infrastructure)",
-            "location": "Bengaluru, India",
-            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
-            "required_skills_detected": [
-                "Python",
-                "Kubernetes",
-                "Docker",
-                "AWS",
-                "Azure",
-                "GCP",
-                "Terraform",
-                "CI/CD"
-            ],
+            "required_skills_detected": [],
             "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
-            "missing_skills": [
-                "Kubernetes",
-                "Docker",
-                "AWS",
-                "Azure",
-                "GCP",
-                "Terraform",
-                "CI/CD"
-            ],
-            "match_percentage": 0.0
+            "currently_learning": [],
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "databricks",
             "title": "Sr Software Engineer - Agentic Applications (Full Stack)",
             "location": "Bengaluru, India",
             "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
-            "required_skills_detected": [
-                "JavaScript",
-                "Python",
-                "React.js",
-                "Node.js",
-                "LLMs",
-                "LangChain",
-                "LangGraph",
-                "CI/CD"
-            ],
-            "matched_skills": [
-                "JavaScript",
-                "React.js",
-                "Node.js"
-            ],
+            "required_skills_detected": [],
+            "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python",
-                "LangGraph"
-            ],
-            "missing_skills": [
-                "LLMs",
-                "LangChain",
-                "CI/CD"
-            ],
-            "match_percentage": 37.5
+            "currently_learning": [],
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "databricks",
             "title": "Sr.Staff Software Engineer- Network Platform",
             "location": "Bengaluru, India",
             "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002",
-            "required_skills_detected": [
-                "Java"
-            ],
-            "matched_skills": [
-                "Java"
-            ],
+            "required_skills_detected": [],
+            "matched_skills": [],
             "limited_exposure": [],
             "currently_learning": [],
             "missing_skills": [],
-            "match_percentage": 100.0
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "databricks",
             "title": "Staff Software Engineer- Databricks AI",
             "location": "Bengaluru, India",
             "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002",
-            "required_skills_detected": [
-                "Java",
-                "Kubernetes",
-                "Docker",
-                "AWS",
-                "Azure",
-                "GCP",
-                "LLMs"
-            ],
-            "matched_skills": [
-                "Java"
-            ],
+            "required_skills_detected": [],
+            "matched_skills": [],
             "limited_exposure": [],
             "currently_learning": [],
-            "missing_skills": [
-                "Kubernetes",
-                "Docker",
-                "AWS",
-                "Azure",
-                "GCP",
-                "LLMs"
-            ],
-            "match_percentage": 14.29
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "databricks",
             "title": "Staff Software Engineer - Ingestion",
             "location": "Bengaluru, India",
             "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002",
-            "required_skills_detected": [
-                "SQL"
-            ],
+            "required_skills_detected": [],
             "matched_skills": [],
             "limited_exposure": [],
             "currently_learning": [],
-            "missing_skills": [
-                "SQL"
-            ],
-            "match_percentage": 0.0
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "databricks",
             "title": "Staff Software Engineer- Networking",
             "location": "Bengaluru, India",
             "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7648669002",
-            "required_skills_detected": [
-                "Java",
-                "Python"
-            ],
-            "matched_skills": [
-                "Java"
-            ],
+            "required_skills_detected": [],
+            "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
+            "currently_learning": [],
             "missing_skills": [],
-            "match_percentage": 50.0
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "meesho",
             "title": "Software Development Engineer III Data",
             "location": "Bangalore, Karnataka",
             "url": "https://jobs.lever.co/meesho/7bb1de7e-8756-412b-8c71-0ba40863edc8",
-            "required_skills_detected": [
-                "Java",
-                "Python",
-                "MySQL",
-                "SQL",
-                "Redis",
-                "Kubernetes",
-                "Docker",
-                "Kafka",
-                "Terraform",
-                "Spark",
-                "Airflow"
-            ],
-            "matched_skills": [
-                "Java",
-                "MySQL"
-            ],
+            "required_skills_detected": [],
+            "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
-            "missing_skills": [
-                "SQL",
-                "Redis",
-                "Kubernetes",
-                "Docker",
-                "Kafka",
-                "Terraform",
-                "Spark",
-                "Airflow"
-            ],
-            "match_percentage": 18.18
+            "currently_learning": [],
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "meesho",
             "title": "Software Development Engineer III DevOps",
             "location": "Bangalore, Karnataka",
             "url": "https://jobs.lever.co/meesho/60e0d986-abe8-42ee-b172-0d9aecb307b7",
-            "required_skills_detected": [
-                "Python",
-                "Kubernetes",
-                "Docker",
-                "Terraform"
-            ],
+            "required_skills_detected": [],
             "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
-            "missing_skills": [
-                "Kubernetes",
-                "Docker",
-                "Terraform"
-            ],
-            "match_percentage": 0.0
+            "currently_learning": [],
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "100ms",
             "title": "Software Engineer Architect – AI Agents (Healthcare)",
             "location": "Bengaluru",
             "url": "https://jobs.lever.co/100ms/2548ba0b-7690-4c7d-aad7-86bd1501fefd",
-            "required_skills_detected": [
-                "Python",
-                "React.js",
-                "REST APIs",
-                "Kubernetes",
-                "AWS",
-                "Azure",
-                "GCP",
-                "LLMs"
-            ],
-            "matched_skills": [
-                "React.js",
-                "REST APIs"
-            ],
+            "required_skills_detected": [],
+            "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
-            "missing_skills": [
-                "Kubernetes",
-                "AWS",
-                "Azure",
-                "GCP",
-                "LLMs"
-            ],
-            "match_percentage": 25.0
+            "currently_learning": [],
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "sarvam",
             "title": "Software Development Engineer 2, Model API Platform",
             "location": "Bengaluru",
             "url": "https://jobs.ashbyhq.com/sarvam/0371342b-5cb8-487b-9310-4d0eb5b37f47",
-            "required_skills_detected": [
-                "Python",
-                "PostgreSQL",
-                "Redis",
-                "Go",
-                "Kubernetes",
-                "LLMs",
-                "CI/CD"
-            ],
+            "required_skills_detected": [],
             "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
-            "missing_skills": [
-                "PostgreSQL",
-                "Redis",
-                "Go",
-                "Kubernetes",
-                "LLMs",
-                "CI/CD"
-            ],
-            "match_percentage": 0.0
+            "currently_learning": [],
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "sarvam",
             "title": "Software Development Engineer 3, Infrastructure Security (DevSecOps)",
             "location": "Bengaluru",
             "url": "https://jobs.ashbyhq.com/sarvam/1dd07b8b-0c0b-422a-8ff4-c99bdc5add68",
-            "required_skills_detected": [
-                "Python",
-                "Kubernetes",
-                "AWS",
-                "Azure",
-                "GCP",
-                "Terraform",
-                "CI/CD"
-            ],
+            "required_skills_detected": [],
             "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
-            "missing_skills": [
-                "Kubernetes",
-                "AWS",
-                "Azure",
-                "GCP",
-                "Terraform",
-                "CI/CD"
-            ],
-            "match_percentage": 0.0
+            "currently_learning": [],
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "sarvam",
             "title": "Software Development Engineer 2, API Platform",
             "location": "Bengaluru",
             "url": "https://jobs.ashbyhq.com/sarvam/fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
-            "required_skills_detected": [
-                "Python",
-                "PostgreSQL",
-                "Redis",
-                "Kubernetes",
-                "LLMs"
-            ],
+            "required_skills_detected": [],
             "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
-            "missing_skills": [
-                "PostgreSQL",
-                "Redis",
-                "Kubernetes",
-                "LLMs"
-            ],
-            "match_percentage": 0.0
+            "currently_learning": [],
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "sarvam",
             "title": "Software Development Engineer 3, Samvaad",
             "location": "Bengaluru",
             "url": "https://jobs.ashbyhq.com/sarvam/4c7378a7-6736-4038-b584-f2dc242d756c",
-            "required_skills_detected": [
-                "JavaScript",
-                "TypeScript",
-                "Python",
-                "React.js",
-                "REST APIs",
-                "MySQL",
-                "SQL",
-                "PostgreSQL",
-                "Kubernetes",
-                "Docker",
-                "AWS",
-                "Azure",
-                "GCP",
-                "Kafka",
-                "CI/CD"
-            ],
-            "matched_skills": [
-                "JavaScript",
-                "React.js",
-                "REST APIs",
-                "MySQL"
-            ],
+            "required_skills_detected": [],
+            "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
-            "missing_skills": [
-                "TypeScript",
-                "SQL",
-                "PostgreSQL",
-                "Kubernetes",
-                "Docker",
-                "AWS",
-                "Azure",
-                "GCP",
-                "Kafka",
-                "CI/CD"
-            ],
-            "match_percentage": 26.67
+            "currently_learning": [],
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "sarvam",
             "title": "Software Development Engineer 3, Data Infrastructure",
             "location": "Bengaluru",
             "url": "https://jobs.ashbyhq.com/sarvam/98a3eeee-68b8-4555-bdc6-3dd683980343",
-            "required_skills_detected": [
-                "Python",
-                "SQL",
-                "Kubernetes",
-                "AWS",
-                "Kafka",
-                "Terraform",
-                "Spark",
-                "Airflow",
-                "LLMs"
-            ],
+            "required_skills_detected": [],
             "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
-            "missing_skills": [
-                "SQL",
-                "Kubernetes",
-                "AWS",
-                "Kafka",
-                "Terraform",
-                "Spark",
-                "Airflow",
-                "LLMs"
-            ],
-            "match_percentage": 0.0
+            "currently_learning": [],
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "sarvam",
             "title": "Software Development Engineer 3, AI & Application Security",
             "location": "Bengaluru",
             "url": "https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91",
-            "required_skills_detected": [
-                "Java",
-                "TypeScript",
-                "Python",
-                "LLMs",
-                "RAG"
-            ],
-            "matched_skills": [
-                "Java"
-            ],
+            "required_skills_detected": [],
+            "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python",
-                "RAG"
-            ],
-            "missing_skills": [
-                "TypeScript",
-                "LLMs"
-            ],
-            "match_percentage": 20.0
+            "currently_learning": [],
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "sarvam",
@@ -619,6 +381,9 @@
             "limited_exposure": [],
             "currently_learning": [],
             "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
             "match_percentage": null
         },
         {
@@ -626,71 +391,45 @@
             "title": "Software Development Engineer 2, IT Security",
             "location": "Bengaluru",
             "url": "https://jobs.ashbyhq.com/sarvam/717a3d3c-29b0-4d3e-b8f3-6cec938c0c87",
-            "required_skills_detected": [
-                "Python"
-            ],
+            "required_skills_detected": [],
             "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
+            "currently_learning": [],
             "missing_skills": [],
-            "match_percentage": 0.0
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "granica",
             "title": "Software Engineer, Data Platform (Bengaluru)",
             "location": "Bengaluru Urban",
             "url": "https://jobs.ashbyhq.com/granica/8712e354-0bd6-4706-8d30-45b6ff4bf7d4",
-            "required_skills_detected": [
-                "Python",
-                "Kubernetes",
-                "Docker",
-                "AWS",
-                "Azure",
-                "GCP",
-                "Terraform",
-                "PySpark",
-                "Spark",
-                "Airflow"
-            ],
+            "required_skills_detected": [],
             "matched_skills": [],
             "limited_exposure": [],
-            "currently_learning": [
-                "Python"
-            ],
-            "missing_skills": [
-                "Kubernetes",
-                "Docker",
-                "AWS",
-                "Azure",
-                "GCP",
-                "Terraform",
-                "PySpark",
-                "Spark",
-                "Airflow"
-            ],
-            "match_percentage": 0.0
+            "currently_learning": [],
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         },
         {
             "company": "atlan",
             "title": "Staff Software Engineer - Infrastructure",
             "location": "India",
             "url": "https://jobs.ashbyhq.com/atlan/20fe5046-b287-40f6-990f-842ad75526e5",
-            "required_skills_detected": [
-                "Kubernetes",
-                "AWS",
-                "CI/CD"
-            ],
+            "required_skills_detected": [],
             "matched_skills": [],
             "limited_exposure": [],
             "currently_learning": [],
-            "missing_skills": [
-                "Kubernetes",
-                "AWS",
-                "CI/CD"
-            ],
-            "match_percentage": 0.0
+            "missing_skills": [],
+            "preferred_skills_detected": [],
+            "preferred_skills_matched": [],
+            "preferred_skills_missing": [],
+            "match_percentage": null
         }
     ]
 }

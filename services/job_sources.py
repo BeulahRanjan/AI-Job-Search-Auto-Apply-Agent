@@ -312,62 +312,75 @@ class JobDiscovery:
     # CHECK RELEVANT JOB TITLES
     # ==========================================
 
+    
     def is_relevant_title(self, title):
 
-        title = title.lower()
+        title = str(title or "").lower().strip()
 
-        keywords = [
-            "enterprise applications developer",
+        # Normalize punctuation and whitespace.
+        normalized_title = re.sub(
+            r"[^a-z0-9+#.]+",
+            " ",
+            title
+        )
+
+        normalized_title = re.sub(
+            r"\s+",
+            " ",
+            normalized_title
+        ).strip()
+
+        # Use configured titles as the source of truth.
+        configured_titles = [
+            re.sub(
+                r"\s+",
+                " ",
+                re.sub(r"[^a-z0-9+#.]+", " ", item.lower())
+            ).strip()
+            for item in JOB_TITLES
+        ]
+
+        # Match complete title phrases, not arbitrary substrings.
+        if any(
+            re.search(
+                rf"(?<![a-z0-9]){re.escape(keyword)}(?![a-z0-9])",
+                normalized_title
+            )
+            for keyword in configured_titles
+        ):
+            return True
+
+        # Additional related software development titles.
+        additional_titles = [
             "full stack developer",
-            "full-stack developer",
             "full stack engineer",
-            "full-stack engineer",
             "web developer",
             "web engineer",
             "frontend developer",
-            "front-end developer",
             "frontend engineer",
-            "front-end engineer",
+            "front end developer",
+            "front end engineer",
             "associate developer",
             "graduate developer",
             "graduate software developer",
+            "enterprise applications developer",
             "engineering intern",
-            "software engineering intern",
             "development intern",
             "entry level developer",
-            "entry-level developer",
             "trainee developer",
-            "software developer",
-            "software engineer",
-            "software development engineer",
-            "backend developer",
-            "backend engineer",
-            "back-end developer",
-            "back-end engineer",
-            "java developer",
-            ".net developer",
-            "dotnet developer",
-            "node.js developer",
-            "nodejs developer",
-            "junior developer",
-            "graduate engineer trainee",
-            "associate software engineer",
-            "software engineer intern",
-            "software developer intern",
-            "backend intern",
             "sde",
-            "application developer",
-            "application engineer"
+            "sde 1",
+            "sde 2"
         ]
 
-        configured_titles = [
-            item.lower() for item in JOB_TITLES
-        ]
-
-        return (
-            any(keyword in title for keyword in keywords)
-            or any(item in title for item in configured_titles)
+        return any(
+            re.search(
+                rf"(?<![a-z0-9]){re.escape(keyword)}(?![a-z0-9])",
+                normalized_title
+            )
+            for keyword in additional_titles
         )
+
 
     # ==========================================
     # CHECK PREFERRED LOCATIONS

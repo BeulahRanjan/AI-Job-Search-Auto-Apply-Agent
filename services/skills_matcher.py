@@ -2,10 +2,34 @@
 import json
 import re
 from pathlib import Path
+from html import unescape
 
 
 INPUT_FILE = Path("data/discovered_jobs.json")
 OUTPUT_FILE = Path("data/job_skill_matches.json")
+RESUME_PROFILE_FILE = Path("data/resume_profile.json")
+WORKING_SKILL_ADDITIONS = [
+    "C#",
+    ".NET",
+    "Entity Framework Core",
+    "Tailwind CSS"
+]
+
+LIMITED_EXPOSURE_SKILLS = [
+    "React Native",
+    "Swagger"
+]
+
+LEARNING_SKILLS = [
+    "Python",
+    "LangGraph",
+    "Ollama",
+    "Playwright",
+    "SQLite",
+    "RAG",
+    "Embeddings",
+    "Vector databases"
+]
 
 
 # Only include skills whose status has been established.
@@ -104,7 +128,103 @@ SKILL_KEYWORDS = {
 class SkillsMatcher:
 
     def __init__(self):
-        self.profile = SKILL_PROFILE
+        self.profile = self.load_skill_profile()
+
+    def load_skill_profile(self):
+
+        if not RESUME_PROFILE_FILE.exists():
+            raise FileNotFoundError(
+                f"Resume profile not found: {RESUME_PROFILE_FILE}. "
+                "Run test_analyzer.py first."
+            )
+
+        with open(
+            RESUME_PROFILE_FILE,
+            "r",
+            encoding="utf-8"
+        ) as file:
+            resume = json.load(file)
+
+        resume_skills = resume.get("skills", {})
+
+        # Collect skills from the resume's technical skill categories.
+        working = []
+
+        categories = [
+            "programming_languages",
+            "frameworks_and_libraries",
+            "databases"
+        ]
+
+        for category in categories:
+            working.extend(resume_skills.get(category, []))
+
+        # REST APIs are also a working skill from the resume.
+        working.extend(
+            skill
+            for skill in resume_skills.get(
+                "computer_science_concepts", []
+            )
+            if skill.lower() == "rest apis"
+        )
+
+        # Retain previously established working skills.
+        working.extend(WORKING_SKILL_ADDITIONS)
+
+        return {
+            "working": list(dict.fromkeys(working)),
+            "limited_exposure": LIMITED_EXPOSURE_SKILLS.copy(),
+            "learning": LEARNING_SKILLS.copy()
+        }
+
+    def extract_section(self, description, heading):
+
+        text = unescape(description or "")
+
+        pattern = (
+            rf"<h[1-6][^>]*>\s*{re.escape(heading)}"
+            rf"\s*</h[1-6]>(.*?)(?=<h[1-6]\b|$)"
+        )
+
+        match = re.search(
+            pattern,
+            text,
+            flags=re.IGNORECASE | re.DOTALL
+        )
+
+        if not match:
+            return ""
+
+        section = match.group(1)
+
+        section = re.sub(
+            r"</li\s*>",
+            "\n",
+            section,
+            flags=re.IGNORECASE
+        )
+
+        section = re.sub(r"<[^>]+>", " ", section)
+        section = unescape(section)
+        section = re.sub(r"\s+", " ", section)
+
+        return section.strip()
+
+
+    def detect_skills(self, text):
+
+        detected = []
+
+        for skill, patterns in SKILL_KEYWORDS.items():
+
+            if any(
+                re.search(pattern, text, re.IGNORECASE)
+                for pattern in patterns
+            ):
+                detected.append(skill)
+
+        return detected
+
 
     def detect_required_skills(self, description):
 
@@ -128,48 +248,70 @@ class SkillsMatcher:
 
         description = job.get("description", "")
 
-        if not description.strip():
 
+
+        if not description.strip():
             print(
                 f"WARNING: No description found for "
                 f"{job.get('company')} - {job.get('title')}"
             )
 
-        required_skills = self.detect_required_skills(
-            description
+        # Extract explicit requirement sections.
+        required_text = self.extract_section(
+            description,
+            "What you'll bring"
         )
+
+        preferred_text = self.extract_section(
+            description,
+            "Preferred qualifications"
+        )
+
+        required_skills = self.detect_skills(required_text)
+        preferred_skills = self.detect_skills(preferred_text)
 
         working = set(self.profile["working"])
         limited = set(self.profile["limited_exposure"])
         learning = set(self.profile["learning"])
 
-        matched = []
-        limited_matches = []
-        learning_matches = []
-        missing = []
+        def classify(skills):
 
-        for skill in required_skills:
+            matched = []
+            limited_matches = []
+            learning_matches = []
+            missing = []
 
-            if skill in working:
-                matched.append(skill)
+            for skill in skills:
 
-            elif skill in limited:
-                limited_matches.append(skill)
+                if skill in working:
+                    matched.append(skill)
 
-            elif skill in learning:
-                learning_matches.append(skill)
+                elif skill in limited:
+                    limited_matches.append(skill)
 
-            else:
-                missing.append(skill)
+                elif skill in learning:
+                    learning_matches.append(skill)
+
+                else:
+                    missing.append(skill)
+
+            return {
+                "matched": matched,
+                "limited": limited_matches,
+                "learning": learning_matches,
+                "missing": missing
+            }
+
+        required_result = classify(required_skills)
+        preferred_result = classify(preferred_skills)
 
         total = len(required_skills)
 
         if total == 0:
             match_percentage = None
-
         else:
             match_percentage = round(
-                len(matched) / total * 100,
+                len(required_result["matched"]) / total * 100,
                 2
             )
 
@@ -180,10 +322,14 @@ class SkillsMatcher:
             "url": job.get("url"),
 
             "required_skills_detected": required_skills,
-            "matched_skills": matched,
-            "limited_exposure": limited_matches,
-            "currently_learning": learning_matches,
-            "missing_skills": missing,
+            "matched_skills": required_result["matched"],
+            "limited_exposure": required_result["limited"],
+            "currently_learning": required_result["learning"],
+            "missing_skills": required_result["missing"],
+
+            "preferred_skills_detected": preferred_skills,
+            "preferred_skills_matched": preferred_result["matched"],
+            "preferred_skills_missing": preferred_result["missing"],
 
             "match_percentage": match_percentage
         }

@@ -1,96 +1,164 @@
 
 import json
 import re
+import html
 from pathlib import Path
+from config import (
+    INDIA_JOB_PREFERENCES,
+    GERMANY_JOB_PREFERENCES
+)
 
 
 INPUT_FILE = Path("data/discovered_jobs.json")
 OUTPUT_FILE = Path("data/job_eligibility.json")
 
-MINIMUM_MONTHLY_SALARY = 15000
+
 
 
 class JobEligibility:
 
     def __init__(self):
-        self.minimum_salary = MINIMUM_MONTHLY_SALARY
+        self.minimum_salary = (
+            INDIA_JOB_PREFERENCES["minimum_monthly_salary"]
+        )
+
+    def detect_country(self, job):
+
+        country = str(job.get("country") or "").lower()
+        location = str(job.get("location") or "").lower()
+        source = str(job.get("source") or "").lower()
+
+        combined = f"{country} {location} {source}"
+
+        german_locations = [
+            "germany", "deutschland",
+            "berlin", "munich", "münchen",
+            "hamburg", "frankfurt", "stuttgart",
+            "cologne", "köln", "dusseldorf",
+            "düsseldorf", "leipzig", "dresden",
+            "hannover", "nuremberg", "nürnberg"
+        ]
+
+        indian_locations = [
+            "india", "bhubaneswar", "pune",
+            "bengaluru", "bangalore", "hyderabad",
+            "mumbai", "delhi", "chennai",
+            "kolkata", "gurgaon", "noida"
+        ]
+
+        if "germany" in combined or "deutschland" in combined:
+            return "Germany"
+
+        if any(city in combined for city in german_locations):
+            return "Germany"
+
+        if any(city in combined for city in indian_locations):
+            return "India"
+
+        return "Unknown"
 
     # ------------------------------------------
-    # Extract experience requirements
+    # CLEAN JOB DESCRIPTION
     # ------------------------------------------
 
+    def clean_description(self, description):
 
+        text = html.unescape(description or "")
+
+        # Remove script and style content.
+        text = re.sub(
+            r"<(script|style)\b[^>]*>.*?</\1>",
+            " ",
+            text,
+            flags=re.IGNORECASE | re.DOTALL
+        )
+
+        # Remove HTML tags.
+        text = re.sub(r"<[^>]+>", " ", text)
+
+        # Normalize whitespace.
+        text = re.sub(r"\s+", " ", text)
+
+        return text.strip()
+
+    # ------------------------------------------
+    # EXTRACT EXPERIENCE REQUIREMENTS
+    # ------------------------------------------
+
+    
     
     def extract_experience(self, description):
 
-        import html
+        text = (description or "").lower()
 
-        text = html.unescape(description or "")
-        text = re.sub(r"<[^>]+>", " ", text)
-        text = re.sub(r"\s+", " ", text).lower()
+        # Explicit zero-experience requirements.
+        zero_experience_patterns = [
+            r"\bno (?:prior |previous |professional )?experience required\b",
+            r"\b0\s*(?:\+|years?|yrs?)\s*(?:of )?(?:relevant )?experience\b",
+            r"\b(?:freshers?|graduates?)\s+(?:are\s+)?welcome\b",
+            r"\bentry[- ]level\b.*?\bno experience\b"
+        ]
 
-        pattern = (
+        for pattern in zero_experience_patterns:
+            if re.search(pattern, text):
+                return {
+                    "minimum_years": 0,
+                    "requirement": "No experience required",
+                    "status": "explicitly_zero"
+                }
+
+        # Recognize ranges and single-number requirements:
+        # 3-5 years of experience
+        # 5+ years in IT security
+        # 5 years of software engineering
+        # 5-9 years in DevOps, platform or security engineering
+
+        year_pattern = re.compile(
             r"(?<![\d\-–—])"
-            r"(?P<low>\d{1,2})"
-            r"(?:\s*(?:-|–|—|to)\s*(?P<high>\d{1,2})|\s*\+)?"
-            r"\s*years?"
+            r"(?P<low>\d{1,2})\s*"
+            r"(?:(?:-|–|—|to)\s*\d{1,2}|\+)?\s*"
+            r"(?:years?|yrs?)\b",
+            re.IGNORECASE
         )
 
-        context_keywords = [
-            "experience", "experienced", "professional",
-            "software", "engineering", "engineer",
-            "backend", "infrastructure", "platform",
-            "production", "security", "development",
-            "developer", "data", "cloud", "devops",
-            "sre", "building", "working", "relevant",
-            "hands-on", "hands on", "distributed systems"
-        ]
+        relevant_context = re.compile(
+            r"\b(experience|engineering|security|devops|"
+            r"software|data|platform|infrastructure|"
+            r"development|audit|privacy|grc|it|"
+            r"building|operating|designing|working|"
+            r"backend|application|professional|hands-on)\b",
+            re.IGNORECASE
+        )
 
         candidates = []
 
-        for match in re.finditer(pattern, text):
+        for match in year_pattern.finditer(text):
 
-            minimum_years = int(match.group("low"))
-            maximum_years = match.group("high")
+            # Inspect the surrounding text to avoid unrelated year references.
+            context = text[match.start():match.start() + 140]
 
-            start = max(0, match.start() - 100)
-            end = min(len(text), match.end() + 120)
-
-            context = text[start:end]
-
-            if not any(
-                keyword in context
-                for keyword in context_keywords
-            ):
+            if not relevant_context.search(context):
                 continue
 
-            if maximum_years:
-                requirement = (
-                    f"{minimum_years}-{int(maximum_years)} years"
-                )
+            minimum_years = int(match.group("low"))
 
-            elif "+" in match.group():
-                requirement = f"{minimum_years}+ years"
-
-            else:
-                requirement = f"{minimum_years} years"
+            if minimum_years > 20:
+                continue
 
             candidates.append({
                 "minimum_years": minimum_years,
-                "requirement": requirement,
+                "requirement": context[:100].strip(),
                 "status": "found"
             })
 
         if not candidates:
-
             return {
                 "minimum_years": None,
                 "requirement": "Not clearly specified",
                 "status": "not_specified"
             }
 
-        # Use the highest minimum requirement found.
-        # For 4-6 years, the minimum is 4, not 6.
+        # Use the highest explicit minimum requirement.
         candidates.sort(
             key=lambda item: item["minimum_years"],
             reverse=True
@@ -99,19 +167,18 @@ class JobEligibility:
         return candidates[0]
 
 
+
     # ------------------------------------------
-    # Detect senior-level positions
+    # DETECT SENIORITY
     # ------------------------------------------
 
+    
     def detect_seniority(self, title, description):
 
         title_text = (title or "").lower()
         description_text = (description or "").lower()
 
-
         senior_title_patterns = [
-            r"\bsde\s*[- ]?iii\b",
-            r"\bsoftware development engineer\s*[- ]?iii\b",
             r"\bsenior\b",
             r"\bstaff\b",
             r"\bprincipal\b",
@@ -119,26 +186,32 @@ class JobEligibility:
             r"\btech(?:nical)?\s+lead\b"
         ]
 
-
         for pattern in senior_title_patterns:
+
             if re.search(pattern, title_text):
+
                 return {
                     "is_senior": True,
-                    "reason": f"Senior-level title detected: {title}"
+                    "reason": (
+                        f"Senior-level title detected: {title}"
+                    )
                 }
 
-        # Also check explicit role descriptions.
         senior_description_patterns = [
-            r"\bas\s+a?\s*senior\s+\w+\s+engineer\b",
-            r"\bsenior\s+devops\s+engineer\b",
-            r"\brole\s+of\s+senior\s+\w+"
+            r"\bas a senior .{0,40}engineer\b",
+            r"\bsenior-level position\b",
+            r"\brole of senior\b"
         ]
 
         for pattern in senior_description_patterns:
+
             if re.search(pattern, description_text):
+
                 return {
                     "is_senior": True,
-                    "reason": "Description explicitly identifies a senior-level role."
+                    "reason": (
+                        "Description explicitly identifies a senior-level role."
+                    )
                 }
 
         return {
@@ -148,10 +221,10 @@ class JobEligibility:
 
 
     # ------------------------------------------
-    # Check salary information
+    # CHECK SALARY
     # ------------------------------------------
 
-    def check_salary(self, salary):
+    def check_salary(self, salary, country):
 
         if salary is None or salary == "":
             return {
@@ -159,15 +232,53 @@ class JobEligibility:
                 "raw_salary": salary
             }
 
-        # Salary formats vary between job platforms.
-        # Do not guess currency or payment frequency.
+    # Germany has no configured personal salary threshold yet.
+    # Do not apply the Indian INR threshold to German jobs.
+        if country == "Germany":
+
+            return {
+                "status": "disclosed_no_threshold",
+                "raw_salary": salary
+            }
+
+        if country != "India":
+
+            return {
+                "status": "requires_manual_review",
+                "raw_salary": salary
+            }
 
         if isinstance(salary, dict):
 
-            salary_text = json.dumps(salary)
+            return {
+                "status": "requires_manual_review",
+                "raw_salary": salary
+            }
 
-        else:
-            salary_text = str(salary)
+        salary_text = str(salary).strip()
+
+        monthly_match = re.search(
+            r"(?:₹|INR|Rs\.?)\s*([\d,]+)"
+            r"\s*(?:/\s*month|per\s+month|monthly|a\s+month)",
+            salary_text,
+            re.IGNORECASE
+        )
+
+        if monthly_match:
+
+            monthly_amount = int(
+                monthly_match.group(1).replace(",", "")
+            )
+
+            return {
+                "status": (
+                    "disclosed_meets_minimum"
+                    if monthly_amount >= self.minimum_salary
+                    else "disclosed_below_minimum"
+                ),
+                "raw_salary": salary_text,
+                "monthly_amount": monthly_amount
+            }
 
         return {
             "status": "requires_manual_review",
@@ -175,12 +286,15 @@ class JobEligibility:
         }
 
     # ------------------------------------------
-    # Evaluate one job
+    # EVALUATE ONE JOB
     # ------------------------------------------
 
     def evaluate_job(self, job):
 
-        description = job.get("description", "")
+        description = self.clean_description(
+            job.get("description", "")
+        )
+
         title = job.get("title", "")
 
         experience = self.extract_experience(description)
@@ -190,31 +304,33 @@ class JobEligibility:
             description
         )
 
+        country = self.detect_country(job)
+
         salary = self.check_salary(
-            job.get("salary")
+            job.get("salary"),
+            country
         )
 
         reasons = []
 
         minimum_years = experience["minimum_years"]
 
+        # Experience assessment.
         if seniority["is_senior"]:
 
             experience_status = "likely_exceeds_fresher_profile"
 
-            reasons.append(
-                seniority["reason"]
-            )
+            reasons.append(seniority["reason"])
 
         elif minimum_years is None:
 
             experience_status = "unclear"
 
             reasons.append(
-                "Experience requirement was not clearly identified."
+                "Experience requirement could not be verified."
             )
 
-        elif minimum_years >= 2:
+        elif minimum_years >= 3:
 
             experience_status = "likely_exceeds_fresher_profile"
 
@@ -222,14 +338,13 @@ class JobEligibility:
                 f"Requires at least {minimum_years} years of experience."
             )
 
-        elif minimum_years >= 1:
+        elif minimum_years in (1, 2):
 
             experience_status = "potential_experience_gap"
 
             reasons.append(
-                f"Requires at least {minimum_years} year(s) of experience. "
-                "Review whether the employer accepts equivalent project "
-                "or internship experience."
+                f"Requires {minimum_years} year(s) of experience. "
+                "Manual assessment needed for an entry-level applicant."
             )
 
         else:
@@ -237,49 +352,81 @@ class JobEligibility:
             experience_status = "potentially_eligible"
 
             reasons.append(
-                "No minimum professional experience above zero was detected."
+                "No minimum professional experience above zero detected."
             )
 
+        # Salary assessment.
         if salary["status"] == "not_disclosed":
 
             reasons.append(
-                "Salary is not disclosed. The ₹15,000/month minimum "
-                "cannot be verified."
+                "Salary is undisclosed and needs verification."
+            )
+
+        elif salary["status"] == "disclosed_below_minimum":
+
+            reasons.append(
+                "Disclosed salary is below ₹15,000 per month."
+            )
+
+        elif salary["status"] == "disclosed_meets_minimum":
+
+            reasons.append(
+                "Disclosed salary meets the Indian minimum."
+            )
+
+        elif salary["status"] == "disclosed_no_threshold":
+
+            reasons.append(
+                "German salary disclosed. No personal minimum "
+                "salary threshold has been configured for Germany."
             )
 
         else:
 
             reasons.append(
-                "Salary information needs manual verification."
+                "Salary requires manual verification."
             )
 
-        # Conservative decision rules.
+        # Final decision.
         if experience_status == "likely_exceeds_fresher_profile":
 
             decision = "exclude"
 
+        elif salary["status"] == "disclosed_below_minimum":
+
+            decision = "exclude"
+        
+        elif country == "Germany":
+            decision = "manual_review"
+
+        elif (
+            experience_status == "potentially_eligible"
+            and salary["status"] == "disclosed_meets_minimum"
+        ):
+
+            decision = "eligible"
+
         else:
 
             decision = "manual_review"
-
+            
         return {
             "company": job.get("company"),
-            "title": job.get("title"),
+            "title": title,
             "location": job.get("location"),
+            "country": country,
             "url": job.get("url"),
-
             "experience_requirement": experience,
             "experience_status": experience_status,
-
             "salary": salary,
-
             "decision": decision,
             "reasons": reasons,
-            "seniority": seniority,
+            "seniority": seniority
         }
 
+
     # ------------------------------------------
-    # Process all discovered jobs
+    # PROCESS ALL DISCOVERED JOBS
     # ------------------------------------------
 
     def run(self):
@@ -290,7 +437,11 @@ class JobEligibility:
             print(f"Expected: {INPUT_FILE}")
             return
 
-        with open(INPUT_FILE, "r", encoding="utf-8") as file:
+        with open(
+            INPUT_FILE,
+            "r",
+            encoding="utf-8"
+        ) as file:
 
             data = json.load(file)
 
@@ -303,6 +454,7 @@ class JobEligibility:
         for job in jobs:
 
             result = self.evaluate_job(job)
+
             results.append(result)
 
             print(
@@ -315,6 +467,14 @@ class JobEligibility:
             )
 
             print(
+                f"Experience status: {result['experience_status']}"
+            )
+
+            print(
+                f"Salary: {result['salary']['status']}"
+            )
+
+            print(
                 f"Decision: {result['decision']}"
             )
 
@@ -324,18 +484,18 @@ class JobEligibility:
             "total_jobs_evaluated": len(results),
 
             "eligible": sum(
-                1 for job in results
-                if job["decision"] == "eligible"
+                job["decision"] == "eligible"
+                for job in results
             ),
 
             "manual_review": sum(
-                1 for job in results
-                if job["decision"] == "manual_review"
+                job["decision"] == "manual_review"
+                for job in results
             ),
 
             "excluded": sum(
-                1 for job in results
-                if job["decision"] == "exclude"
+                job["decision"] == "exclude"
+                for job in results
             ),
 
             "jobs": results
@@ -362,9 +522,9 @@ class JobEligibility:
         print("\n========== SUMMARY ==========")
 
         print(f"Total evaluated: {output['total_jobs_evaluated']}")
+        print(f"Eligible: {output['eligible']}")
         print(f"Manual review: {output['manual_review']}")
         print(f"Excluded: {output['excluded']}")
-        print(f"Eligible: {output['eligible']}")
 
         print(f"\nSaved results to: {OUTPUT_FILE}")
 

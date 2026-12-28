@@ -1,18 +1,109 @@
 {
-    "name": "",
-    "email": "",
-    "phone": "",
-    "education": [],
+    "name": "Beulah Ranjan",
+    "email": "beulahranjan@gmail.com",
+    "phone": "+91-8249030986",
+    "education": [
+        {
+            "degree": "B.Tech CSE",
+            "institute": "XIM University",
+            "duration": "2021-2025",
+            "graduation_year": 2025,
+            "cgpa": "8.34/10"
+        },
+        {
+            "degree": "ISC(XII)",
+            "institute": "Spicer Higher Secondary School, Pune",
+            "duration": "2021",
+            "graduation_year": 2021,
+            "percentage": "92.75%"
+        },
+        {
+            "degree": "ICSE(X)",
+            "institute": "Spicer Higher Secondary School, Pune",
+            "duration": "2019",
+            "graduation_year": 2019,
+            "percentage": "86.4%"
+        }
+    ],
     "skills": {
-        "programming_languages": [],
-        "frameworks_and_libraries": [],
-        "databases": [],
-        "developer_tools": [],
-        "computer_science_concepts": []
+        "programming_languages": [
+            "JavaScript",
+            "Java",
+            "SQL"
+        ],
+        "frameworks_and_libraries": [
+            "React.js",
+            "Node.js",
+            "Express.js",
+            "MongoDB",
+            "Socket.IO",
+            "BullMQ"
+        ],
+        "databases": [
+            "MySQL",
+            "MongoDB",
+            "Redis"
+        ],
+        "developer_tools": [
+            "Git",
+            "GitHub",
+            "VS Code",
+            "Postman",
+            "NGINX"
+        ],
+        "computer_science_concepts": [
+            "Data Structures & Algorithms",
+            "Object-Oriented Programming",
+            "Database Management Systems",
+            "Authentication",
+            "Load Balancing",
+            "Debugging",
+            "Testing",
+            "Problem Solving",
+            "REST APIs"
+        ]
     },
-    "experience_level": "",
-    "work_experience": [],
-    "projects": [],
-    "achievements": [],
+    "experience_level": "fresher",
+    "work_experience": [
+        {
+            "company": "Startup",
+            "dates": "April 2024 - May 2024",
+            "role": "Full Stack Developer Intern",
+            "location": "Remote",
+            "description": "Collaborated with team members to develop and maintain a full-stack social media application using React Native. Implemented authentication, profile management, and API integrations while ensuring application reliability and responsiveness. Developed and optimized 25+ reusable UI components, improving maintainability and performance across multiple devices. Performed debugging, testing, and troubleshooting to identify and resolve software defects, improving application reliability. Documented implementation details and contributed to continuous improvement of application features."
+        }
+    ],
+    "projects": [
+        {
+            "name": "AI-Powered GitHub Ticket-to-PR Developer Agent",
+            "dates": "Nov 2026 - Present",
+            "technologies": [
+                "Python",
+                "LangGraph",
+                "GitHub API",
+                "LLMs",
+                "Git",
+                "Pytest"
+            ],
+            "description": "Developed a CLI-based AI software engineering agent that retrieves GitHub issues, acceptance criteria, comments, linked PRs, and project dependencies to generate structured implementation plans. Implemented codebase analysis workflows to identify relevant files, APIs, services, database models, and existing implementations, helping determine completed, partially implemented, and missing functionality. Designed multi-stage agent orchestration for ticket understanding, dependency-aware task execution, AI-assisted code implementation, and automated validation. Automated Git workflows, including branch management, code review, commit generation, and GitHub pull request creation, with human approval gates before critical operations."
+        },
+        {
+            "name": "AI-Powered Security & Performance Code Review Agent",
+            "dates": "Sept 2026 - Oct 2026",
+            "technologies": [
+                "Python",
+                "LLMs",
+                "Git Hooks",
+                "AST",
+                "Semgrep",
+                "Git"
+            ],
+            "description": "Developed a read-only AI code review agent that monitors source code changes and analyzes modified code to identify potential security vulnerabilities, performance bottlenecks, and coding issues. Integrated Git diff analysis to extract changed code lines and relevant surrounding context, minimizing unnecessary LLM input and analysis overhead. Implemented AI-powered vulnerability analysis to explain security risks, potential exploitation scenarios, severity levels, and recommended remediation strategies. Designed a human-in-the-loop review interface with real-time developer notifications, keeping code modifications and remediation decisions entirely under developer control."
+        }
+    ],
+    "achievements": [
+        "Solved 580+ Data Structures and Algorithms problems on LeetCode, strengthening analytical thinking, problem-solving, and programming skills.",
+        "Earned NPTEL Certification in Cloud Distributed Computing, gaining knowledge of distributed systems, scalability, and cloud-based architectures"
+    ],
     "preferred_roles": []
 }

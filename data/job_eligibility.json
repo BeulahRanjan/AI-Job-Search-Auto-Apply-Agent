@@ -1,17 +1,18 @@
 {
-    "total_jobs_evaluated": 29,
+    "total_jobs_evaluated": 28,
     "eligible": 0,
-    "manual_review": 1,
-    "excluded": 28,
+    "manual_review": 2,
+    "excluded": 26,
     "jobs": [
         {
             "company": "commerceiq",
             "title": "Software Development Engineer - III",
             "location": "Bengaluru, Karnataka, India",
+            "country": "India",
             "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045822003",
             "experience_requirement": {
                 "minimum_years": 8,
-                "requirement": "8+ years",
+                "requirement": "8+ years of experience in software engineering. 3+ years of experience in leading small to medium-si",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
@@ -22,7 +23,7 @@
             "decision": "exclude",
             "reasons": [
                 "Requires at least 8 years of experience.",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": false,
@@ -33,10 +34,11 @@
             "company": "commerceiq",
             "title": "Software Development Engineer - III",
             "location": "Bengaluru, Karnataka, India",
+            "country": "India",
             "url": "https://job-boards.greenhouse.io/commerceiq/jobs/8045817003",
             "experience_requirement": {
                 "minimum_years": 8,
-                "requirement": "8+ years",
+                "requirement": "8+ years of experience in software engineering. 3+ years of experience in leading small to medium-si",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
@@ -47,7 +49,7 @@
             "decision": "exclude",
             "reasons": [
                 "Requires at least 8 years of experience.",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": false,
@@ -58,6 +60,7 @@
             "company": "gitlab",
             "title": "Enterprise Applications Developer, Enterprise AI",
             "location": "Bangalore, India",
+            "country": "India",
             "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940982002",
             "experience_requirement": {
                 "minimum_years": null,
@@ -71,8 +74,8 @@
             },
             "decision": "manual_review",
             "reasons": [
-                "Experience requirement was not clearly identified.",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Experience requirement could not be verified.",
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": false,
@@ -83,6 +86,7 @@
             "company": "gitlab",
             "title": "Senior Software Engineer - AI Engineering: Agent Foundations",
             "location": "Bangalore, India",
+            "country": "India",
             "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987961002",
             "experience_requirement": {
                 "minimum_years": null,
@@ -97,7 +101,7 @@
             "decision": "exclude",
             "reasons": [
                 "Senior-level title detected: Senior Software Engineer - AI Engineering: Agent Foundations",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": true,
@@ -108,6 +112,7 @@
             "company": "gitlab",
             "title": "Staff Software Engineer, AI Engineering: Agent Foundations",
             "location": "Bangalore, India",
+            "country": "India",
             "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
             "experience_requirement": {
                 "minimum_years": null,
@@ -122,7 +127,7 @@
             "decision": "exclude",
             "reasons": [
                 "Senior-level title detected: Staff Software Engineer, AI Engineering: Agent Foundations",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": true,
@@ -133,6 +138,7 @@
             "company": "gitlab",
             "title": "Staff Software Engineer, Security Foundations",
             "location": "Bangalore, India",
+            "country": "India",
             "url": "https://job-boards.greenhouse.io/gitlab/jobs/8632446002",
             "experience_requirement": {
                 "minimum_years": null,
@@ -147,7 +153,7 @@
             "decision": "exclude",
             "reasons": [
                 "Senior-level title detected: Staff Software Engineer, Security Foundations",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": true,
@@ -158,6 +164,7 @@
             "company": "gitlab",
             "title": "Staff Software Engineer, Security Platform: Authentication",
             "location": "Bangalore, India",
+            "country": "India",
             "url": "https://job-boards.greenhouse.io/gitlab/jobs/8930224002",
             "experience_requirement": {
                 "minimum_years": null,
@@ -172,7 +179,7 @@
             "decision": "exclude",
             "reasons": [
                 "Senior-level title detected: Staff Software Engineer, Security Platform: Authentication",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": true,
@@ -183,10 +190,11 @@
             "company": "databricks",
             "title": "Senior Staff Software Engineer - Backend",
             "location": "Bengaluru, India",
+            "country": "India",
             "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8421894002",
             "experience_requirement": {
                 "minimum_years": 10,
-                "requirement": "10+ years",
+                "requirement": "10+ years of software engineering experience. - deep expertise building and operating large-scale di",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
@@ -197,7 +205,7 @@
             "decision": "exclude",
             "reasons": [
                 "Senior-level title detected: Senior Staff Software Engineer - Backend",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": true,
@@ -208,10 +216,11 @@
             "company": "databricks",
             "title": "Senior Staff Software Engineer (Backend)",
             "location": "Bengaluru, India",
+            "country": "India",
             "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7651345002",
             "experience_requirement": {
                 "minimum_years": 10,
-                "requirement": "10+ years",
+                "requirement": "10+ years of software engineering experience - deep expertise building and operating large-scale dis",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
@@ -222,7 +231,7 @@
             "decision": "exclude",
             "reasons": [
                 "Senior-level title detected: Senior Staff Software Engineer (Backend)",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": true,
@@ -233,10 +242,11 @@
             "company": "databricks",
             "title": "Senior Staff Software Engineer- Networking",
             "location": "Bengaluru, India",
+            "country": "India",
             "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8433583002",
             "experience_requirement": {
                 "minimum_years": 10,
-                "requirement": "10+ years",
+                "requirement": "10+ years of software engineering experience - deep expertise in building and operating large-scale",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
@@ -247,7 +257,7 @@
             "decision": "exclude",
             "reasons": [
                 "Senior-level title detected: Senior Staff Software Engineer- Networking",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": true,
@@ -256,37 +266,13 @@
         },
         {
             "company": "databricks",
-            "title": "Software Engineer (Infrastructure)",
-            "location": "Bengaluru, India",
-            "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002",
-            "experience_requirement": {
-                "minimum_years": 3,
-                "requirement": "3-5 years",
-                "status": "found"
-            },
-            "experience_status": "likely_exceeds_fresher_profile",
-            "salary": {
-                "status": "not_disclosed",
-                "raw_salary": null
-            },
-            "decision": "exclude",
-            "reasons": [
-                "Requires at least 3 years of experience.",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
-            ],
-            "seniority": {
-                "is_senior": false,
-                "reason": "No clear senior-level designation detected."
-            }
-        },
-        {
-            "company": "databricks",
             "title": "Sr Software Engineer - Agentic Applications (Full Stack)",
             "location": "Bengaluru, India",
+            "country": "India",
             "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8679982002",
             "experience_requirement": {
                 "minimum_years": 5,
-                "requirement": "5+ years",
+                "requirement": "5+ years of experience in full-stack development, with strong expertise in python and react.js . pro",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
@@ -297,7 +283,7 @@
             "decision": "exclude",
             "reasons": [
                 "Requires at least 5 years of experience.",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": false,
@@ -308,10 +294,11 @@
             "company": "databricks",
             "title": "Sr.Staff Software Engineer- Network Platform",
             "location": "Bengaluru, India",
+            "country": "India",
             "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002",
             "experience_requirement": {
                 "minimum_years": 10,
-                "requirement": "10+ years",
+                "requirement": "10+ years of software engineering experience. - deep expertise in building and operating large-scale",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
@@ -322,7 +309,7 @@
             "decision": "exclude",
             "reasons": [
                 "Senior-level title detected: Sr.Staff Software Engineer- Network Platform",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": true,
@@ -333,10 +320,11 @@
             "company": "databricks",
             "title": "Staff Software Engineer- Databricks AI",
             "location": "Bengaluru, India",
+            "country": "India",
             "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002",
             "experience_requirement": {
                 "minimum_years": 10,
-                "requirement": "10+ years",
+                "requirement": "10+ years of experience developing large-scale distributed systems, scaling infrastructure, or build",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
@@ -347,7 +335,7 @@
             "decision": "exclude",
             "reasons": [
                 "Senior-level title detected: Staff Software Engineer- Databricks AI",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": true,
@@ -358,10 +346,11 @@
             "company": "databricks",
             "title": "Staff Software Engineer - Ingestion",
             "location": "Bengaluru, India",
+            "country": "India",
             "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8200692002",
             "experience_requirement": {
                 "minimum_years": 8,
-                "requirement": "8+ years",
+                "requirement": "8+ years of software engineering experience. - experience building and operating large-scale distrib",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
@@ -372,7 +361,7 @@
             "decision": "exclude",
             "reasons": [
                 "Senior-level title detected: Staff Software Engineer - Ingestion",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": true,
@@ -383,10 +372,11 @@
             "company": "databricks",
             "title": "Staff Software Engineer- Networking",
             "location": "Bengaluru, India",
+            "country": "India",
             "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7648669002",
             "experience_requirement": {
                 "minimum_years": 8,
-                "requirement": "8+ years",
+                "requirement": "8+ years of software engineering experience - experience with one or more programming languages incl",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
@@ -397,7 +387,7 @@
             "decision": "exclude",
             "reasons": [
                 "Senior-level title detected: Staff Software Engineer- Networking",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
                 "is_senior": true,
@@ -408,10 +398,11 @@
             "company": "meesho",
             "title": "Software Development Engineer III Data",
             "location": "Bangalore, Karnataka",
+            "country": "India",
             "url": "https://jobs.lever.co/meesho/7bb1de7e-8756-412b-8c71-0ba40863edc8",
             "experience_requirement": {
                 "minimum_years": 5,
-                "requirement": "5-8 years",
+                "requirement": "5-8 years of professional experience in software/data engineering with a focus on distributed data s",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
@@ -421,22 +412,23 @@
             },
             "decision": "exclude",
             "reasons": [
-                "Senior-level title detected: Software Development Engineer III Data",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Requires at least 5 years of experience.",
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
-                "is_senior": true,
-                "reason": "Senior-level title detected: Software Development Engineer III Data"
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
             }
         },
         {
             "company": "meesho",
             "title": "Software Development Engineer III DevOps",
             "location": "Bangalore, Karnataka",
+            "country": "India",
             "url": "https://jobs.lever.co/meesho/60e0d986-abe8-42ee-b172-0d9aecb307b7",
             "experience_requirement": {
                 "minimum_years": 4,
-                "requirement": "4-7 years",
+                "requirement": "4 to 7 years of in-depth and hands-on professional experience in devops/infrastructure engineering d",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
@@ -446,33 +438,39 @@
             },
             "decision": "exclude",
             "reasons": [
-                "Senior-level title detected: Software Development Engineer III DevOps",
-                "Salary is not disclosed. The ₹15,000/month minimum cannot be verified."
+                "Requires at least 4 years of experience.",
+                "Salary is undisclosed and needs verification."
             ],
             "seniority": {
-                "is_senior": true,
-                "reason": "Senior-level title detected: Software Development Engineer III DevOps"
+                "is_senior": false,
+                "reason": "No clear senior-level designation detected."
             }
         },
         {
             "company": "100ms",
             "title": "Software Engineer Architect – AI Agents (Healthcare)",
             "location": "Bengaluru",
+            "country": "India",
             "url": "https://jobs.lever.co/100ms/2548ba0b-7690-4c7d-aad7-86bd1501fefd",
             "experience_requirement": {
                 "minimum_years": 10,
-                "requirement": "10+ years",
+                "requirement": "10+ years of professional software engineering experience, including several years designing and ope",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
             "salary": {
                 "status": "requires_manual_review",
-                "raw_salary": "{\"min\": 5000000, \"max\": 15000000, \"currency\": \"INR\", \"interval\": \"per-year-salary\"}"
+                "raw_salary": {
+                    "min": 5000000,
+                    "max": 15000000,
+                    "currency": "INR",
+                    "interval": "per-year-salary"
+                }
             },
             "decision": "exclude",
             "reasons": [
                 "Requires at least 10 years of experience.",
-                "Salary information needs manual verification."
+                "Salary requires manual verification."
             ],
             "seniority": {
                 "is_senior": false,
@@ -483,21 +481,27 @@
             "company": "sarvam",
             "title": "Software Development Engineer 2, Model API Platform",
             "location": "Bengaluru",
+            "country": "India",
             "url": "https://jobs.ashbyhq.com/sarvam/0371342b-5cb8-487b-9310-4d0eb5b37f47",
             "experience_requirement": {
                 "minimum_years": 4,
-                "requirement": "4-6 years",
+                "requirement": "4–6 years of building and operating production backend systems. • at least one service you owned end",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
             "salary": {
                 "status": "requires_manual_review",
-                "raw_salary": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}"
+                "raw_salary": {
+                    "compensationTierSummary": null,
+                    "scrapeableCompensationSalarySummary": null,
+                    "compensationTiers": [],
+                    "summaryComponents": []
+                }
             },
             "decision": "exclude",
             "reasons": [
                 "Requires at least 4 years of experience.",
-                "Salary information needs manual verification."
+                "Salary requires manual verification."
             ],
             "seniority": {
                 "is_senior": false,
@@ -508,21 +512,27 @@
             "company": "sarvam",
             "title": "Software Development Engineer 3, Infrastructure Security (DevSecOps)",
             "location": "Bengaluru",
+            "country": "India",
             "url": "https://jobs.ashbyhq.com/sarvam/1dd07b8b-0c0b-422a-8ff4-c99bdc5add68",
             "experience_requirement": {
                 "minimum_years": 5,
-                "requirement": "5-9 years",
+                "requirement": "5–9 years in devops, platform or security engineering, with at least 2 in a bank, fintech, payments",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
             "salary": {
                 "status": "requires_manual_review",
-                "raw_salary": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}"
+                "raw_salary": {
+                    "compensationTierSummary": null,
+                    "scrapeableCompensationSalarySummary": null,
+                    "compensationTiers": [],
+                    "summaryComponents": []
+                }
             },
             "decision": "exclude",
             "reasons": [
                 "Requires at least 5 years of experience.",
-                "Salary information needs manual verification."
+                "Salary requires manual verification."
             ],
             "seniority": {
                 "is_senior": false,
@@ -533,21 +543,27 @@
             "company": "sarvam",
             "title": "Software Development Engineer 2, API Platform",
             "location": "Bengaluru",
+            "country": "India",
             "url": "https://jobs.ashbyhq.com/sarvam/fd9ca9f7-c546-4264-acc6-ee4e58c0e693",
             "experience_requirement": {
                 "minimum_years": 3,
-                "requirement": "3+ years",
+                "requirement": "3+ years building production backend systems - strong python in production: asyncio, fastapi or simi",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
             "salary": {
                 "status": "requires_manual_review",
-                "raw_salary": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}"
+                "raw_salary": {
+                    "compensationTierSummary": null,
+                    "scrapeableCompensationSalarySummary": null,
+                    "compensationTiers": [],
+                    "summaryComponents": []
+                }
             },
             "decision": "exclude",
             "reasons": [
                 "Requires at least 3 years of experience.",
-                "Salary information needs manual verification."
+                "Salary requires manual verification."
             ],
             "seniority": {
                 "is_senior": false,
@@ -558,21 +574,27 @@
             "company": "sarvam",
             "title": "Software Development Engineer 3, Samvaad",
             "location": "Bengaluru",
+            "country": "India",
             "url": "https://jobs.ashbyhq.com/sarvam/4c7378a7-6736-4038-b584-f2dc242d756c",
             "experience_requirement": {
                 "minimum_years": 5,
-                "requirement": "5-8 years",
+                "requirement": "5-8 years of backend development experience, with exposure to distributed systems and container orch",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
             "salary": {
                 "status": "requires_manual_review",
-                "raw_salary": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}"
+                "raw_salary": {
+                    "compensationTierSummary": null,
+                    "scrapeableCompensationSalarySummary": null,
+                    "compensationTiers": [],
+                    "summaryComponents": []
+                }
             },
             "decision": "exclude",
             "reasons": [
                 "Requires at least 5 years of experience.",
-                "Salary information needs manual verification."
+                "Salary requires manual verification."
             ],
             "seniority": {
                 "is_senior": false,
@@ -583,21 +605,27 @@
             "company": "sarvam",
             "title": "Software Development Engineer 3, Data Infrastructure",
             "location": "Bengaluru",
+            "country": "India",
             "url": "https://jobs.ashbyhq.com/sarvam/98a3eeee-68b8-4555-bdc6-3dd683980343",
             "experience_requirement": {
                 "minimum_years": 2,
-                "requirement": "2-5 years",
+                "requirement": "2–5 years of experience) to own this platform end to end. you will design, build and run systems tha",
                 "status": "found"
             },
-            "experience_status": "likely_exceeds_fresher_profile",
+            "experience_status": "potential_experience_gap",
             "salary": {
                 "status": "requires_manual_review",
-                "raw_salary": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}"
+                "raw_salary": {
+                    "compensationTierSummary": null,
+                    "scrapeableCompensationSalarySummary": null,
+                    "compensationTiers": [],
+                    "summaryComponents": []
+                }
             },
-            "decision": "exclude",
+            "decision": "manual_review",
             "reasons": [
-                "Requires at least 2 years of experience.",
-                "Salary information needs manual verification."
+                "Requires 2 year(s) of experience. Manual assessment needed for an entry-level applicant.",
+                "Salary requires manual verification."
             ],
             "seniority": {
                 "is_senior": false,
@@ -608,21 +636,27 @@
             "company": "sarvam",
             "title": "Software Development Engineer 3, AI & Application Security",
             "location": "Bengaluru",
+            "country": "India",
             "url": "https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91",
             "experience_requirement": {
                 "minimum_years": 3,
-                "requirement": "3-6 years",
+                "requirement": "3–6 years in application security or security engineering, with real development experience. for the",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
             "salary": {
                 "status": "requires_manual_review",
-                "raw_salary": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}"
+                "raw_salary": {
+                    "compensationTierSummary": null,
+                    "scrapeableCompensationSalarySummary": null,
+                    "compensationTiers": [],
+                    "summaryComponents": []
+                }
             },
             "decision": "exclude",
             "reasons": [
                 "Requires at least 3 years of experience.",
-                "Salary information needs manual verification."
+                "Salary requires manual verification."
             ],
             "seniority": {
                 "is_senior": false,
@@ -633,21 +667,27 @@
             "company": "sarvam",
             "title": "Software Development Engineer 3, Governance, Risk and Compliance",
             "location": "Bengaluru",
+            "country": "India",
             "url": "https://jobs.ashbyhq.com/sarvam/b0ece9d4-b18a-4847-aa25-7b7b05982961",
             "experience_requirement": {
                 "minimum_years": 5,
-                "requirement": "5+ years",
+                "requirement": "5+ years in information-security grc, audit or privacy at a technology company. has taken at least o",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
             "salary": {
                 "status": "requires_manual_review",
-                "raw_salary": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}"
+                "raw_salary": {
+                    "compensationTierSummary": null,
+                    "scrapeableCompensationSalarySummary": null,
+                    "compensationTiers": [],
+                    "summaryComponents": []
+                }
             },
             "decision": "exclude",
             "reasons": [
                 "Requires at least 5 years of experience.",
-                "Salary information needs manual verification."
+                "Salary requires manual verification."
             ],
             "seniority": {
                 "is_senior": false,
@@ -658,21 +698,27 @@
             "company": "sarvam",
             "title": "Software Development Engineer 2, IT Security",
             "location": "Bengaluru",
+            "country": "India",
             "url": "https://jobs.ashbyhq.com/sarvam/717a3d3c-29b0-4d3e-b8f3-6cec938c0c87",
             "experience_requirement": {
                 "minimum_years": 5,
-                "requirement": "5+ years",
+                "requirement": "5+ years in it security or corporate security engineering, at least 2 of them owning identity or end",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
             "salary": {
                 "status": "requires_manual_review",
-                "raw_salary": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}"
+                "raw_salary": {
+                    "compensationTierSummary": null,
+                    "scrapeableCompensationSalarySummary": null,
+                    "compensationTiers": [],
+                    "summaryComponents": []
+                }
             },
             "decision": "exclude",
             "reasons": [
                 "Requires at least 5 years of experience.",
-                "Salary information needs manual verification."
+                "Salary requires manual verification."
             ],
             "seniority": {
                 "is_senior": false,
@@ -683,21 +729,27 @@
             "company": "granica",
             "title": "Software Engineer, Data Platform (Bengaluru)",
             "location": "Bengaluru Urban",
+            "country": "India",
             "url": "https://jobs.ashbyhq.com/granica/8712e354-0bd6-4706-8d30-45b6ff4bf7d4",
             "experience_requirement": {
                 "minimum_years": 5,
-                "requirement": "5+ years",
+                "requirement": "5+ years in software/data engineering or infrastructure roles - strong python skills (backend apis a",
                 "status": "found"
             },
             "experience_status": "likely_exceeds_fresher_profile",
             "salary": {
                 "status": "requires_manual_review",
-                "raw_salary": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}"
+                "raw_salary": {
+                    "compensationTierSummary": null,
+                    "scrapeableCompensationSalarySummary": null,
+                    "compensationTiers": [],
+                    "summaryComponents": []
+                }
             },
             "decision": "exclude",
             "reasons": [
                 "Requires at least 5 years of experience.",
-                "Salary information needs manual verification."
+                "Salary requires manual verification."
             ],
             "seniority": {
                 "is_senior": false,
@@ -708,6 +760,7 @@
             "company": "atlan",
             "title": "Staff Software Engineer - Infrastructure",
             "location": "India",
+            "country": "India",
             "url": "https://jobs.ashbyhq.com/atlan/20fe5046-b287-40f6-990f-842ad75526e5",
             "experience_requirement": {
                 "minimum_years": null,
@@ -717,12 +770,17 @@
             "experience_status": "likely_exceeds_fresher_profile",
             "salary": {
                 "status": "requires_manual_review",
-                "raw_salary": "{\"compensationTierSummary\": null, \"scrapeableCompensationSalarySummary\": null, \"compensationTiers\": [], \"summaryComponents\": []}"
+                "raw_salary": {
+                    "compensationTierSummary": null,
+                    "scrapeableCompensationSalarySummary": null,
+                    "compensationTiers": [],
+                    "summaryComponents": []
+                }
             },
             "decision": "exclude",
             "reasons": [
                 "Senior-level title detected: Staff Software Engineer - Infrastructure",
-                "Salary information needs manual verification."
+                "Salary requires manual verification."
             ],
             "seniority": {
                 "is_senior": true,

@@ -100,6 +100,8 @@ RESUME:
             profile = json.loads(
                 response["message"]["content"]
             )
+            print("\nDEBUG - Raw Ollama response:")
+            print(json.dumps(profile, indent=2, ensure_ascii=False))
         except json.JSONDecodeError as error:
             raise ValueError(
                 "Ollama returned invalid JSON."

@@ -1,29 +1,80 @@
 
-# Job search configuration
+# ==========================================
+# INDIA JOB SEARCH
+# ==========================================
 
+INDIA_JOB_PREFERENCES = {
+    "locations": [
+        "Bhubaneswar",
+        "Pune",
+        "Bengaluru",
+        "Bangalore",
+        "Hyderabad",
+        "Remote"
+    ],
+
+    "minimum_monthly_salary": 15000,
+
+    "experience_levels": [
+        "Fresher",
+        "Entry Level",
+        "Junior",
+        "0-2 years"
+    ]
+}
+
+
+# ==========================================
+# GERMANY JOB SEARCH
+# ==========================================
+
+GERMANY_JOB_PREFERENCES = {
+    "locations": [
+        "Germany",
+        "Berlin",
+        "Munich",
+        "Hamburg",
+        "Frankfurt",
+        "Stuttgart",
+        "Cologne",
+        "Dusseldorf"
+    ],
+
+    "experience_levels": [
+        "Graduate",
+        "Entry Level",
+        "Junior",
+        "0-2 years"
+    ],
+
+    "minimum_monthly_salary": None,
+
+    "country": "Germany"
+}
+
+
+# ==========================================
+# COMMON JOB TITLES
+# ==========================================
 
 JOB_TITLES = [
-    # General software development
     "Software Developer",
     "Software Engineer",
     "Software Development Engineer",
     "Application Developer",
     "Application Engineer",
 
-    # Backend development
     "Backend Developer",
     "Backend Engineer",
     "Back-end Developer",
     "Back-end Engineer",
 
-    # Programming-specific roles
     "Java Developer",
     ".NET Developer",
     "Dotnet Developer",
     "Node.js Developer",
     "NodeJS Developer",
 
-    # Fresher and junior roles
     "Junior Developer",
     "Junior Software Engineer",
     "Associate Software Engineer",
@@ -32,7 +83,6 @@ JOB_TITLES = [
     "Trainee Software Engineer",
     "Entry Level Software Engineer",
 
-    # Internship roles
     "Software Engineer Intern",
     "Software Developer Intern",
     "Backend Developer Intern",
@@ -41,28 +91,23 @@ JOB_TITLES = [
 ]
 
 
-PREFERRED_LOCATIONS = [
-    "Bhubaneswar",
-    "Pune",
-    "Bengaluru",
-    "Bangalore",
-    "Hyderabad",
-    "Remote"
-]
+# ==========================================
+# LEGACY SETTINGS
+# Keep these for existing modules
+# ==========================================
+
+PREFERRED_LOCATIONS = INDIA_JOB_PREFERENCES["locations"]
+
+MINIMUM_MONTHLY_SALARY = (
+    INDIA_JOB_PREFERENCES["minimum_monthly_salary"]
+)
+
+EXPERIENCE_LEVELS = INDIA_JOB_PREFERENCES["experience_levels"]
 
 
-
-MINIMUM_MONTHLY_SALARY = 15000
-
-EXPERIENCE_LEVELS = [
-    "Fresher",
-    "Entry Level",
-    "Junior",
-    "0-2 years"
-]
-
-# Add company board identifiers here.
-# These are NOT company names.
+# ==========================================
+# EXISTING COMPANY ATS SOURCES
+# ==========================================
 
 GREENHOUSE_BOARDS = [
     "groww",
